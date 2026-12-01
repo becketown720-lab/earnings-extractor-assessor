@@ -1778,5 +1778,115 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
     "saved_at": "2026-11-29T06:07:59+08:00"
+  },
+  {
+    "cik": "1943896",
+    "company": "Rubrik, Inc.",
+    "accession": "0001943896-26-000063",
+    "release_date": "2026-11-30",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 461.514,
+        "unit": "USD millions",
+        "quote": "Total revenue | 461,514"
+      },
+      "operating_income": {
+        "value": -58.409,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (58,409)"
+      },
+      "net_income": {
+        "value": -48.674,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (48,674)"
+      },
+      "diluted_eps": {
+        "value": -0.23,
+        "unit": "USD per share",
+        "quote": "Net loss per share, basic and diluted | $ | (0.23)"
+      }
+    },
+    "guidance": {
+      "text": "Rubrik expects revenue of $456 million to $458 million for the fourth quarter of fiscal 2027.",
+      "quote": "Revenue of $456 million to $458 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says Subscription ARR grew 32% while its contribution margin widened by over 600 basis points and free cash flow reached $96 million.",
+        "quote": "Growing Subscription ARR 32% while expanding Subscription ARR contribution margin by over 600 basis points and generating $96 million of free cash flow demonstrates strong growth at scale combined with operating leverage."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising its full-year outlook.",
+        "quote": "We are raising our outlook for the full year and look forward to ending the year strong."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the third quarter results show the company's momentum and that he is more confident than ever in the opportunity.",
+        "quote": "Our third quarter results clearly demonstrate Rubrik’s momentum, and we are more confident than ever in the opportunity ahead"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of momentum and being more confident than ever, and the CFO of strong growth at scale and a raised outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1943896-0001943896-26-000063.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
+    "saved_at": "2026-12-02T06:08:23+08:00"
+  },
+  {
+    "cik": "789933",
+    "company": "NACCO INDUSTRIES INC",
+    "accession": "0000789933-26-000191",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "NACCO expects its Environmental Solutions business to reach profitability in the fourth quarter of 2026 and in 2027.",
+      "quote": "Environmental Solutions Expected to Achieve Profitability in Q4 2026 and in 2027"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The presentation expects recurring annual EBITDA of $50 million from current businesses, with 2025 projects adding $11 million from 2026.",
+        "quote": "Expected recurring Annual EBITDA of $50M from current businesses - Projects signed in 2025 expected to add $11M of annual EBITDA, starting in 2026"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The presentation says slower regulatory approvals pushed mitigation credit sales into later years, deferring revenue.",
+        "quote": "Slower regulatory approvals pushed mitigation credit sales into later years – deferring revenues, not eliminating them"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The presentation says near-term earnings from Minerals & Royalties are expected to moderate, while Contract Mining has improved.",
+        "quote": "Contract Mining: Improved performance • Minerals & Royalties: Near-term earnings expected to moderate"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The presentation stresses dependable cash generation and growth, but names deferred mitigation revenue, weaker solar economics and moderating royalty earnings."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/789933-0000789933-26-000191.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/nacconovember2026investo.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/0000789933-26-000191-index.htm",
+    "saved_at": "2026-12-02T06:08:23+08:00"
   }
 ]

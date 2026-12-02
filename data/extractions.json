@@ -1888,5 +1888,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/nacconovember2026investo.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/0000789933-26-000191-index.htm",
     "saved_at": "2026-12-02T06:08:23+08:00"
+  },
+  {
+    "cik": "1807794",
+    "company": "Credo Technology Group Holding Ltd",
+    "accession": "0001628280-26-076473",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 540.189,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 540,189"
+      },
+      "operating_income": {
+        "value": 144.082,
+        "unit": "USD millions",
+        "quote": "Operating income | 144,082"
+      },
+      "net_income": {
+        "value": 156.977,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 156,977"
+      },
+      "diluted_eps": {
+        "value": 0.8,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.80"
+      }
+    },
+    "guidance": {
+      "text": "Credo expects third-quarter fiscal 2027 revenue of between $645.0 million and $655.0 million.",
+      "quote": "Revenue is expected to be between $645.0 million and $655.0 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter set records, with revenue of $540.2 million growing 102% year over year.",
+        "quote": "Credo delivered record financial results in the second quarter of fiscal 2027, with revenue of $540.2 million and non-GAAP net income of $271.1 million, growing 102% and 112% year-over-year, respectively."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the company's connectivity strategy positions it to benefit from expanding connectivity markets.",
+        "quote": "Our full-spectrum connectivity strategy positions us to capitalize on the rapidly expanding front-end, scale-out, scale-up and scale-in connectivity markets."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the company's opportunity is to improve the economics of AI, not only to connect more accelerators.",
+        "quote": "Ultimately, our opportunity is not simply to connect more accelerators, but to fundamentally improve the economics of AI."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the results a record and describes rapidly expanding markets, with no headwind mentioned."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1807794-0001628280-26-076473.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/0001628280-26-076473-index.htm",
+    "saved_at": "2026-12-03T06:08:55+08:00"
+  },
+  {
+    "cik": "1002047",
+    "company": "NetApp, Inc.",
+    "accession": "0001193125-26-483686",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-30",
+    "period_label": "quarter ended 30 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 2300,
+        "unit": "USD millions",
+        "quote": "Net revenues | 2,300 | 1,705 | 4,325 | 3,264"
+      },
+      "operating_income": {
+        "value": 577,
+        "unit": "USD millions",
+        "quote": "Income from operations | 577 | 399 | 1,061 | 708"
+      },
+      "net_income": {
+        "value": 453,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 453 | $ | 305 | $ | 828 | $ | 538"
+      },
+      "diluted_eps": {
+        "value": 2.27,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 2.27 | $ | 1.51 | $ | 4.14 | $ | 2.66"
+      }
+    },
+    "guidance": {
+      "text": "NetApp expects third-quarter fiscal 2027 net revenues of $2.250 billion to $2.400 billion.",
+      "quote": "Net revenues are expected to be in the range of: | $2.250 billion - $2.400 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says Q2 set all-time highs for revenue, gross profit, operating income and EPS.",
+        "quote": "Q2 was another record-setting quarter for NetApp, with all-time highs for revenue, gross profit1, operating income1, and EPS1."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says broad-based demand drove accelerating revenue growth.",
+        "quote": "Broad-based demand across industries and geographies drove accelerating revenue growth, highlighted by new customer wins, multi-year agreements, and expansion into new workloads"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company is again materially raising its full-year outlook.",
+        "quote": "We are again materially raising our full-year outlook as we invest to capture the long runway of growth ahead."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes a record-setting quarter, accelerating growth and a materially raised full-year outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1002047-0001193125-26-483686.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.htm",
+    "saved_at": "2026-12-03T06:08:55+08:00"
   }
 ]

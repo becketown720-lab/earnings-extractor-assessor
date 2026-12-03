@@ -2014,5 +2014,128 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/ntap-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.htm",
     "saved_at": "2026-12-03T06:08:55+08:00"
+  },
+  {
+    "cik": "100591",
+    "company": "ARGAN INC",
+    "accession": "0001104659-26-134320",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 412.88,
+        "unit": "USD millions",
+        "quote": "REVENUES | $ | 412,880"
+      },
+      "operating_income": {
+        "value": 64.509,
+        "unit": "USD millions",
+        "quote": "INCOME FROM OPERATIONS | 64,509"
+      },
+      "net_income": {
+        "value": 61.421,
+        "unit": "USD millions",
+        "quote": "NET INCOME | 61,421"
+      },
+      "diluted_eps": {
+        "value": 4.35,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 4.35"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter brought record revenue, net income and adjusted EBITDA.",
+        "quote": "We delivered exceptionally strong performance in the third quarter, highlighted by record consolidated revenue, net income, and adjusted EBITDA."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin was 19.5% and SG&A fell to 3.8% of revenue.",
+        "quote": "We achieved gross margin of 19.5% and remained disciplined in our cost structure with SG&A declining to 3.8% of revenue."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO calls the demand pipeline robust and expects to add several new projects over the next four to twelve months.",
+        "quote": "Our demand pipeline is robust, and we expect to add several new projects over the next four to twelve months."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter exceptionally strong, cites records and a robust pipeline, and raised the dividend."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/100591-0001104659-26-134320.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/agx-ex99d1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/100591/000110465926134320/0001104659-26-134320-index.htm",
+    "saved_at": "2026-12-04T06:08:47+08:00"
+  },
+  {
+    "cik": "48465",
+    "company": "HORMEL FOODS CORP /DE/",
+    "accession": "0000048465-26-000069",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-25",
+    "period_label": "quarter ended 25 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 3101.944,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 3,101,944"
+      },
+      "operating_income": {
+        "value": 175.24,
+        "unit": "USD millions",
+        "quote": "Operating Income | 175,240"
+      },
+      "net_income": {
+        "value": 106.851,
+        "unit": "USD millions",
+        "quote": "Net Earnings (Loss) Attributable to Hormel Foods Corporation | $ | 106,851"
+      },
+      "diluted_eps": {
+        "value": 0.19,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.19"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027, Hormel expects net sales of $13.0 billion to $13.3 billion, with organic net sales growth of 0% to +3%.",
+      "quote": "Net sales in the range of $13.0 billion to $13.3 billion; organic net sales1 growth of 0% to +3%"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says fiscal 2026 brought growth in organic net sales and adjusted operating income, and strong cash flow.",
+        "quote": "We delivered growth in both organic net sales and adjusted operating income, generated strong cash flow, and sharpened our portfolio, further positioning the Company for the future."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The company plans to invest in fiscal 2027 behind four imperatives, including innovation and supply chain.",
+        "quote": "We believe this is the right time to invest behind the business, and we plan to direct that investment toward four imperatives in fiscal 2027"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects the consumer environment to stay challenged but sees another year of progress.",
+        "quote": "While we expect the consumer environment to remain challenged, we believe the strength of our portfolio, coupled with sharper execution, supports another year of progress"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO cites growth and strong cash flow but expects the consumer environment to remain challenged."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/48465-0000048465-26-000069.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/0000048465-26-000069-index.htm",
+    "saved_at": "2026-12-04T06:08:47+08:00"
   }
 ]

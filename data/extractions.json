@@ -2137,5 +2137,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/hrlearningsrelease2026q4.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000069/0000048465-26-000069-index.htm",
     "saved_at": "2026-12-04T06:08:47+08:00"
+  },
+  {
+    "cik": "711404",
+    "company": "COOPER COMPANIES, INC.",
+    "accession": "0001628280-26-077124",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1074.6,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 1,074.6"
+      },
+      "operating_income": {
+        "value": 184.0,
+        "unit": "USD millions",
+        "quote": "Operating income | 184.0"
+      },
+      "net_income": {
+        "value": 110.9,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 110.9"
+      },
+      "diluted_eps": {
+        "value": 0.58,
+        "unit": "USD per share",
+        "quote": "Earnings per share - diluted | $ | 0.58"
+      }
+    },
+    "guidance": {
+      "text": "Cooper expects first quarter fiscal 2027 total revenue of $1.027 billion to $1.037 billion, with organic growth of 3% to 4%.",
+      "quote": "Fiscal first quarter 2027 total revenue of $1.027 - $1.037 billion (organic growth of 3% to 4%)"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The Executive Chair says the company finished fiscal 2026 on a positive note across its businesses.",
+        "quote": "We finished fiscal 2026 on a positive note across our businesses"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The Board's top priority is to appoint the right chief executive.",
+        "quote": "Our number one priority as a Board is to bring on the right CEO."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company stays focused on long-term performance through commercial excellence, efficiency and faster product innovation.",
+        "quote": "we remain focused on driving long-term performance through commercial excellence, greater operational efficiency, and accelerated product innovation"
+      },
+      {
+        "id": "M4",
+        "topic": "margins",
+        "claim": "Non-GAAP operating margin fell to 24% from 27%, mainly because of investment in commercial capabilities and innovation.",
+        "quote": "On a non-GAAP basis, operating margin was 24% compared with 27% in the prior year period, driven primarily by incremental investments in commercial capabilities and innovation to support future growth."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The Executive Chair describes a positive finish to the year, while noting the search for a new CEO."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/711404-0001628280-26-077124.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm",
+    "saved_at": "2026-12-05T06:08:29+08:00"
+  },
+  {
+    "cik": "1318008",
+    "company": "Zumiez Inc",
+    "accession": "0001171843-26-007891",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 223.155,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 223,155"
+      },
+      "operating_income": {
+        "value": 5.825,
+        "unit": "USD millions",
+        "quote": "Operating profit | 5,825"
+      },
+      "net_income": {
+        "value": 3.983,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 3,983"
+      },
+      "diluted_eps": {
+        "value": 0.27,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 0.27"
+      }
+    },
+    "guidance": {
+      "text": "Zumiez expects net sales of $253 million to $259 million for the three months ending 30 January 2027.",
+      "quote": "Net sales are projected to be in the range of $253 to $259 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the US business took a step back this year, with lower traffic tied to soft footwear and apparel trends.",
+        "quote": "our U.S. business took a step back this year as we experienced lower traffic levels tied to ongoing softness in footwear and softer apparel trends"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The company is responding by adding newness to its assortments and improving marketing and sales tactics.",
+        "quote": "We are moving quickly in response to our recent domestic performance to positively impact the customer experience by infusing our assortments with more newness and on trend styles and enhancing our marketing and sales tactics."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Promotions remain elevated in the US, while full-price selling is gaining traction in Canada, Europe and Australia.",
+        "quote": "While the domestic promotional environment remains elevated, our full price selling model is gaining further traction in Canada, Europe, and Australia."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO is confident the company can weather current headwinds and keep investing for long-term growth.",
+        "quote": "I am confident that we are well positioned to weather the current headwinds and continue investing in the people and strategies that fuel long-term growth and increased shareholder value."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO says the US business took a step back and names headwinds, though he states confidence in the long term."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1318008-0001171843-26-007891.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/0001171843-26-007891-index.htm",
+    "saved_at": "2026-12-05T06:08:29+08:00"
   }
 ]

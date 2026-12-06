@@ -1,82 +1,70 @@
 {
-  "fetched_at": "2026-12-05T11:04:40+08:00",
+  "fetched_at": "2026-12-06T10:15:44+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-04",
-    "end": "2026-12-04",
+    "end": "2026-12-05",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 11,
-  "answered": 10,
+  "requests": 9,
+  "answered": 8,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-04",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-05",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 109 ms"
+      "detail": "HTTP 200, 3 KB in 138 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 59 ms"
+      "detail": "HTTP 200, 148 KB in 131 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 19 ms"
+      "detail": "HTTP 200, 156 KB in 124 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 17 ms"
-    },
-    {
-      "name": "SABINE ROYALTY TRUST filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/index.json",
-      "ok": true,
-      "detail": "HTTP 200, 1 KB in 116 ms"
-    },
-    {
-      "name": "SABINE ROYALTY TRUST press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
-      "ok": true,
-      "detail": "HTTP 200, 33 KB in 89 ms"
+      "detail": "HTTP 200, 153 KB in 64 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 37 ms"
+      "detail": "HTTP 200, 3,175 KB in 110 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 21 ms"
+      "detail": "HTTP 200, 4,447 KB in 155 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 48 ms"
+      "detail": "HTTP 200, 2,745 KB in 104 ms"
+    },
+    {
+      "name": "COOPER COMPANIES, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
+      "ok": true,
+      "detail": "HTTP 200, 3,727 KB in 172 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000710752.json",
       "ok": false,
       "detail": "HTTP 404 from data.sec.gov: the address was not found"
-    },
-    {
-      "name": "COOPER COMPANIES, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000711404.json",
-      "ok": true,
-      "detail": "HTTP 200, 3,727 KB in 77 ms"
     }
   ],
   "files": [
@@ -87,8 +75,6 @@
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_710752_000119312526487939_index.json",
-    "www.sec.gov_Archives_edgar_data_710752_000119312526487939_sbr-ex99_1.htm"
+    "efts.sec.gov_search-index_from0.json"
   ]
 }

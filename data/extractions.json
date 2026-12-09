@@ -2445,5 +2445,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/exhibit991q310312026pressr.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/751365/000162828026077670/0001628280-26-077670-index.htm",
     "saved_at": "2026-12-09T06:08:09+08:00"
+  },
+  {
+    "cik": "1639300",
+    "company": "Ollie's Bargain Outlet Holdings, Inc.",
+    "accession": "0001140361-26-047283",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 680.158,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 680,158 | $ | 613,619 | $ | 2,080,391"
+      },
+      "operating_income": {
+        "value": 58.503,
+        "unit": "USD millions",
+        "quote": "Operating income | 58,503 | 55,414 | 236,535"
+      },
+      "net_income": {
+        "value": 47.668,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 47,668 | $ | 46,172 | $ | 189,522"
+      },
+      "diluted_eps": {
+        "value": 0.8,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.80 | $ | 0.75 | $ | 3.15"
+      }
+    },
+    "guidance": {
+      "text": "Ollie's now expects fiscal 2026 net sales of $2.942 to $2.949 billion, up from $2.928 to $2.941 billion before.",
+      "quote": "Net sales | $2.942 to $2.949 billion | $2.928 to $2.941 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says comparable store sales, net sales and adjusted EPS were all ahead of expectations, with net sales up by double digits.",
+        "quote": "Comparable store sales, net sales, and adjusted earnings per share were all ahead of our expectations, with net sales increasing by double digits"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin fell 40 basis points to 40.9%, mainly because of targeted price investments, partly offset by lower supply chain costs.",
+        "quote": "Gross margin decreased 40 basis points to 40.9%. The decrease was primarily driven by targeted investments in price"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "SG&A as a share of net sales was flat at 29.4%.",
+        "quote": "Selling, general, and administrative (“SG&A”) expenses as a percentage of net sales were flat at 29.4%"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company updated its fiscal 2026 outlook, which includes $28.4 million of IEEPA tariff refunds.",
+        "quote": "The Company’s full-year outlook includes $28.4 million of IEEPA tariff refunds, a portion of which the Company is reinvesting in pricing actions."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the quarter was ahead of expectations and the results reinforce the durability of the model."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1639300-0001140361-26-047283.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/ef20087253_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/0001140361-26-047283-index.htm",
+    "saved_at": "2026-12-10T06:07:26+08:00"
+  },
+  {
+    "cik": "1676238",
+    "company": "Braze, Inc.",
+    "accession": "0001676238-26-000047",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 236.726,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 236,726 | $ | 190,842"
+      },
+      "operating_income": {
+        "value": -28.6,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (28,600) | (37,545)"
+      },
+      "net_income": {
+        "value": -27.262,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to Braze, Inc. | $ | (27,262) | $ | (35,998)"
+      },
+      "diluted_eps": {
+        "value": -0.24,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to Braze, Inc. common stockholders, basic and diluted | $ | (0.24)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Revenue rose 24.0% year on year to $236.7 million, driven mainly by new customers, upsells and renewals.",
+        "quote": "Revenue was $236.7 million compared to $190.8 million in the third quarter of the fiscal year ended January 31, 2026, up 24.0% year-over-year, driven primarily by new customers, upsells and renewals."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "GAAP gross margin fell to 65.6% from 67.2% a year earlier.",
+        "quote": "GAAP gross margin was 65.6% compared to 67.2% in the third quarter of the fiscal year ended January 31, 2026."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The GAAP operating loss narrowed to $28.6 million from $37.5 million, with $35.6 million of stock-based compensation a primary contributor.",
+        "quote": "GAAP operating loss was $28.6 million compared to an operating loss of $37.5 million in the third quarter of the fiscal year ended January 31, 2026."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The highlights stress 24.0% revenue growth, more customers and a narrower operating loss; the release quotes no executive."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1676238-0001676238-26-000047.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/a20261031-brazeincxq327ear.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/0001676238-26-000047-index.htm",
+    "saved_at": "2026-12-10T06:07:26+08:00"
   }
 ]

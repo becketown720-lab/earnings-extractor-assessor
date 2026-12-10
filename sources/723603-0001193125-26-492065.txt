@@ -1,0 +1,399 @@
+Company: CULP INC (CIK 723603)
+Accession: 0001193125-26-492065
+Results released: 2026-12-09
+Press release: https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/culp-ex99_1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/0001193125-26-492065-index.htm
+Saved: 2026-12-11T06:09:23+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 culp-ex99_1.htm EX-99.1
+Exhibit 99.1
+CULP ANNOUNCES SECOND QUARTER FISCAL 2027 RESULTS
+Strategic Execution Drives Profitability and Net Cash Position
+Bedding Business Continues to Outperform
+HIGH POINT, N.C. (December 9, 2026) – Culp, Inc. (NASDAQ: CULP), a leading provider of fabrics for bedding and upholstery fabrics for residential, commercial, and hospitality furniture and other applications, today reported financial and operating results for its second fiscal quarter ended November 1, 2026.
+Fiscal 2027 Second Quarter Financial Highlights
+▪ Bedding segment sales increased to $31.3 million from $30.8 million in the prior-year period, and consolidated net sales for the quarter were $52.5 million compared to net sales of $53.2 million in the prior-year period, despite subdued bedding and upholstery markets that continue to be impacted by cautious consumer spending and low housing activity.
+▪ Consolidated gross profit significantly increased to $9.1 million, or 17.3% of sales, driven by strong double-digit profitability in both the bedding and upholstery segments, compared with prior-year period gross profit of $5.8 million, or 10.9% of sales, which included $0.9 million of restructuring related expenses.
+▪ Operating income of $637 thousand, or 1.2% of sales, representing a substantial improvement from the prior-year period loss from operations of $(3.5) million, or (6.5)% of sales, which included $0.5 thousand of restructuring expenses.
+▪ Net income of $43 thousand, compared to a net loss of $(4.3) million, or $(.34) per diluted share, in the prior-year period.
+- | Adjusted EBITDA of $1.5 million, reflecting a significant improvement from negative $(992) thousand in the prior-year period (see reconciliation table on page 12) driven by improved cost structure and operating performance during the quarter.
+▪ Net cash of $1.2 million, consisting of $14.7 million in total cash and $13.5 million in total debt, compared to net debt at the end of the prior fiscal year of $10.9 million and net debt of $7.6 million at the end of the prior-year second quarter (see reconciliation table on page 9), and with the Company maintaining total liquidity of $34.2 million at second quarter end, consisting of $14.7 million in cash and $19.5 million in borrowing availability under its domestic credit facility.
+▪ For the first six months of fiscal 2027, cash flow from operations increased to $12.8 million compared to cash used in operations of ($1.2) million in the prior-year period, and free cash flow increased to $12.0 million from negative $(1.4) million in the prior-year period. Adjusted free cash flow (excluding capital expenditures of $775 thousand and other items) for the first six months of fiscal 2027 increased to $12.5 million from $10 thousand in the prior-year period (see reconciliation table on page 9).
+Executive Commentary
+Iv Culp, President and Chief Executive Officer, commented, “We are very pleased with our second quarter performance and the continued progress of our team. Our efforts to simplify our business, lower our cost structure, and position CULP for profitable growth are increasingly evident in our results, despite industry conditions that
+-MORE-
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 2
+December 9, 2026
+remain at or near multi-year lows.
+“Our bedding business continues to be a real bright spot. Revenue grew nearly 2% for the quarter and more than 7% for the first half of the year, while available industry data indicates bedding sales and unit volumes declined between 5% and 7%. We believe this outperformance reflects market share gains driven by our design and product innovation, strong customer relationships, and the strategic advantages of our global platform.
+“We are especially encouraged that our transformation work is generating stronger profitability. Our bedding business delivered its highest run-rate gross profit in several years, while our upholstery business continued to perform well in a difficult home furnishings market, delivering a solid double-digit gross margin for the quarter. Consolidated gross profit increased substantially, and we returned to profitability at both the operating and net income levels. We also made significant progress in improving our cash flow and strengthening our balance sheet, moving to a net cash position at the end of the quarter from $11 million in net debt just six months ago.
+“Overall, we feel good about the direction of our business. However, the industry demand backdrop remains at trough-like levels, and we are not relying on a market recovery to drive further progress. Our focus remains on continuing to improve the business and delivering sustainable profitability in the current environment. At the same time, our platform has meaningful available capacity that, combined with our more efficient cost structure, should provide strong operating leverage as demand eventually improves, creating opportunities to accelerate earnings growth, enhance cash generation, and increase shareholder value.”
+Financial Outlook
+Due to macro-economic uncertainty and the fluid global trade environment, the Company is providing only limited forward guidance at this time, with such guidance based on information available at the time of this press release and reflecting certain assumptions by management regarding the Company’s business and industry conditions.
+▪
+The Company expects solid year-over-year sales growth in the second half of fiscal 2027 to drive increased sales for the full year, with the bedding business expected to continue outperforming industry revenue trends and deliver mid to high single-digit year-over-year sales growth in the third quarter.
+▪
+The Company expects the operational benefits of its recent integration and platform optimization initiatives to continue driving significant year-over-year improvement in profitability during the second half of fiscal 2027, with positive operating income and adjusted EBITDA comparing favorably to prior-year period results.
+▪
+The Company will continue to prioritize free cash flow generation throughout fiscal 2027 while leveraging some strategic borrowings under its China credit facilities at preferred interest rates.
+Fiscal 2027 Second Quarter Business Segment Highlights
+Bedding
+▪
+Sales in this segment were $31.3 million for the second quarter, compared with sales of $30.8 million in the prior-year period.
+▪
+Gross profit in the bedding segment was $5.5 million, or 17.5% of sales, a significant improvement from the prior-year period’s gross profit of $3.1 million, or 10.1% of sales, driven primarily by the cost benefits of recent restructuring actions and enhanced operating efficiencies.
+Upholstery
+▪
+Sales in this segment were $21.2 million for the second quarter, compared with sales of $22.4 million in the prior-year period.
+▪
+Gross profit in the upholstery segment was $3.6 million, or 17.0% of sales, compared to $3.6 million, or 16.1% of sales, in the prior-year period, reflecting consistent operating margins.
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 3
+December 9, 2026
+Conference Call
+Culp, Inc. will hold a conference call to discuss financial results for the second quarter of its fiscal year 2027 on Thursday, December 10, 2026, at 9:00 a.m. Eastern Time. A live webcast of this call can be accessed on the “Upcoming Events” section on the “Investor Relations” page of the Company’s website, www.culp.com. A replay of the webcast will be available for 30 days under the “Past Events” section on the “Investor Relations” page of the Company’s website.
+About the Company
+Culp, Inc. is one of the largest marketers of mattress fabrics for bedding and upholstery fabrics for residential, commercial, and hospitality furniture and other applications in North America. The Company markets a variety of fabrics to its global customer base of leading bedding and furniture companies, including fabrics produced at Culp’s manufacturing facilities and fabrics sourced through other suppliers. Culp has manufacturing and sourcing capabilities located in the United States, China, Haiti, Turkey, and Vietnam.
+Investor Relations Contact
+Mary Beth Hunsberger, Chief Financial Officer
+mbhunsberger@culp.com
+Forward Looking Statements
+This release contains “forward-looking statements” within the meaning of the federal securities laws, including the Private Securities Litigation Reform Act of 1995 (Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934). Such statements are inherently subject to risks and uncertainties that may cause actual events and results to differ materially from such statements. Forward-looking statements are statements that include projections, expectations, or beliefs about future events or results or otherwise are not statements of historical fact. Such statements are often but not always characterized by qualifying words such as “expect,” “believe,” “will,” “may,” “should,” “could,” “potential,” “continue,” “target,” “predict,” “seek,” “anticipate,” “estimate,” “intend,” “plan,” “project,” and their derivatives, and include but are not limited to statements about expectations, projections, or trends for our future operations, expectations with respect to tariffs, strategic initiatives and plans, restructuring and integration actions, production levels, new product launches, sales, profit margins, profitability, operating (loss) income, capital expenditures, working capital levels, cost savings (including, without limitation, anticipated cost savings from restructuring and integration actions), income taxes, SG&A or other expenses, pre-tax (loss) income, earnings, cash flow, and other performance or liquidity measures, as well as any statements regarding dividends, share repurchases, liquidity, use of cash and cash requirements, ending cash balances and cash positions, borrowing capacity, investments, potential acquisitions, cash and non-cash restructuring and restructuring-related charges, expenses, and/or credits, net proceeds from restructuring related asset dispositions, future economic or industry trends, public health epidemics, or other future developments. There can be no assurance that we will realize these expectations or meet our guidance, or that these beliefs will prove correct.
+Factors that could influence the matters discussed in such statements include the level of housing starts and sales of existing homes, demand for home furnishings products, consumer confidence, trends in disposable income, and general economic conditions. Decreases in these economic indicators could have a negative effect on our business and prospects. Likewise, increases in interest rates, particularly home mortgage rates, and increases in consumer debt or the general rate of inflation, could affect us adversely. Changes in consumer tastes or preferences toward products not produced by us could erode demand for our products. Changes in tariffs or trade policy, including changes in U.S. trade enforcement priorities, or changes in the value of the U.S. dollar versus other currencies, could affect our financial results because a significant portion of our operations are located outside the United States. Relatedly, litigation is ongoing as to whether businesses that paid tariffs that were invalidated by the U.S. Supreme Court in February 2026 may receive or retain refunds for those tariffs, which could be significant. Also, economic or political instability in international areas could affect our operations or sources of goods in those areas, as well as demand for our products in international markets. The future performance of our business depends in part on our success in conducting and finalizing acquisition negotiations and integrating acquired businesses into our existing operations. The impact of public health emergencies or epidemics on employees, customers, suppliers, and the global economy could also adversely affect our operations and financial performance. In addition, the impact of potential asset impairments, including impairments of property, plant, and equipment, inventory, or intangible
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 4
+December 9, 2026
+assets, as well as the impact of valuation allowances applied against our net deferred income tax assets, could affect our financial results. Increases in freight costs, labor costs, and raw material prices, including increases in market prices for petrochemical products, can also significantly affect the prices we pay for shipping, labor, and raw materials, respectively, and in turn, increase our operating costs and decrease our profitability. Also, our success in diversifying our supply chain with reliable partners to effectively service our global platform could affect our operations and adversely affect our financial results. Finally, the future performance of our business also depends on our ability to successfully restructure our bedding operations, integrate our bedding and upholstery segments and realize the expected benefits of that integration effort, which may not meet our expectations. Further information about these factors, as well as other factors that could affect our future operations or financial results and the matters discussed in forward-looking statements, is included in Item 1A “Risk Factors” in our most recent Form 10-K report filed with the Securities and Exchange Commission.
+Many of these factors are macroeconomic in nature and are, therefore, beyond our control. Should one or more of these risks or uncertainties materialize, or should underlying assumptions prove incorrect, our actual results, performance or achievements may vary materially from those described in this release as anticipated, believed, estimated, expected, intended, planned or projected. The forward-looking statements included in this release are made only as of the date of this release. Unless required by United States federal securities laws, we neither intend nor assume any obligation to update these forward-looking statements for any reason after the date of this release to conform these statements to actual results or to changes in our expectations. A forward-looking statement is neither a prediction nor a guarantee of future events or circumstances, and those future events or circumstances may not occur. Additional risks and uncertainties that we do not presently know about or that we currently consider to be immaterial may also affect our business operations or financial results.
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 5
+December 9, 2026
+CULP, INC.
+CONSOLIDATED STATEMENTS OF NET INCOME (LOSS)
+FOR THE THREE AND SIX MONTHS ENDED NOVEMBER 1, 2026 AND NOVEMBER 2, 2025
+Unaudited
+(Amounts in Thousands, Except for Per Share Data)
+THREE MONTHS ENDED
+Amount | Percent of Sales
+November 1, | November 2, | % Over | November 1, | November 2,
+2026 | 2025 | (Under) | 2026 | 2025
+Net sales | $ | 52,486 | $ | 53,202 | (1.3 | )% | 100.0 | % | 100.0 | %
+Cost of sales | (43,402 | ) | (47,420 | ) | (8.5 | )% | 82.7 | % | 89.1 | %
+Gross profit | 9,084 | 5,782 | 57.1 | % | 17.3 | % | 10.9 | %
+Selling, general and administrative expenses | (8,447 | ) | (8,738 | ) | (3.3 | )% | 16.1 | % | 16.4 | %
+Restructuring expense | — | (499 | ) | (100.0 | )% | 0.0 | % | (0.9 | )%
+Income (loss) from operations | 637 | (3,455 | ) | N.M. | 1.2 | % | (6.5 | )%
+Interest expense | (82 | ) | (199 | ) | (58.8 | )% | 0.2 | % | 0.4 | %
+Interest income | 155 | 249 | (37.8 | )% | 0.3 | % | 0.5 | %
+Other expense | (539 | ) | (694 | ) | (22.3 | )% | 1.0 | % | 1.3 | %
+Income (loss) before income taxes | 171 | (4,099 | ) | N.M. | 0.3 | % | (7.7 | )%
+Income tax expense (1) | (128 | ) | (207 | ) | (38.2 | )% | 74.9 | % | (5.1 | )%
+Net income (loss) | $ | 43 | $ | (4,306 | ) | N.M. | 0.1 | % | (8.1 | )%
+Net income (loss) per share - basic | $ | 0.00 | $ | (0.34 | ) | N.M.
+Net income (loss) per share - diluted | $ | 0.00 | $ | (0.34 | ) | N.M.
+Average shares outstanding-basic | 12,762 | 12,629 | 1.1 | %
+Average shares outstanding-diluted | 12,836 | 12,629 | 1.6 | %
+Notes
+(1) The percent of sales column for income tax expense is calculated as a percent of income (loss) before income taxes.
+SIX MONTHS ENDED
+Amount | Percent of Sales
+November 1, | November 2, | % Over | November 1, | November 2,
+2026 | 2025 | (Under) | 2026 | 2025
+Net sales | $ | 106,459 | $ | 103,893 | 2.5 | % | 100.0 | % | 100.0 | %
+Cost of sales | (81,997 | ) | (90,883 | ) | (9.8 | )% | 77.0 | % | 87.5 | %
+Gross profit | 24,462 | 13,010 | 88.0 | % | 23.0 | % | 12.5 | %
+Selling, general and administrative expenses | (17,157 | ) | (17,858 | ) | (3.9 | )% | 16.1 | % | 17.2 | %
+Restructuring credit | — | 3,010 | (100.0 | )% | 0.0 | % | (2.9 | )%
+Income (loss) from operations | 7,305 | (1,838 | ) | N.M. | 6.9 | % | (1.8 | )%
+Interest expense | (237 | ) | (381 | ) | (37.8 | )% | 0.2 | % | 0.4 | %
+Interest income | 290 | 483 | (40.0 | )% | 0.3 | % | 0.5 | %
+Other expense (1) | (338 | ) | (1,225 | ) | (72.4 | )% | 0.3 | % | 1.2 | %
+Income (loss) before income taxes | 7,020 | (2,961 | ) | N.M. | 6.6 | % | (2.9 | )%
+Income tax expense (2) | (996 | ) | (1,576 | ) | (36.8 | )% | 14.2 | % | (53.2 | )%
+Net income (loss) | 6,024 | (4,537 | ) | N.M. | 5.7 | % | (4.4 | )%
+Net income (loss) per share - basic | $ | 0.47 | $ | (0.36 | ) | N.M.
+Net income (loss) per share - diluted | $ | 0.47 | $ | (0.36 | ) | N.M.
+Average shares outstanding-basic | 12,718 | 12,598 | 1.0 | %
+Average shares outstanding-diluted | 12,817 | 12,598 | 1.7 | %
+Notes
+(1) Other expense is presented net of $814,000 of insurance proceeds received in connection with the resolution of a legal matter.
+(2) Percent of sales column for income tax expense is calculated as a percent of income (loss) before income taxes.
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 6
+December 9, 2026
+CULP, INC.
+CONSOLIDATED BALANCE SHEETS
+NOVEMBER 1, 2026, NOVEMBER 2, 2025, AND MAY 3, 2026
+Unaudited
+(Amounts in Thousands)
+Amounts
+(Condensed) | (Condensed) | (Condensed)
+November 1, | November 2, | * May 3,
+2026 | 2025 | 2026
+Current assets
+Cash and cash equivalents | $ | 14,717 | $ | 10,728 | $ | 8,273
+Short-term investments - rabbi trust | 1,535 | 1,415 | 1,477
+Accounts receivable, net | 19,314 | 20,642 | 20,369
+Inventories | 43,540 | 49,941 | 47,494
+Short-term notes receivable | 333 | 5,017 | 297
+Current income taxes receivable | 205 | — | 142
+Assets held for sale | — | 124 | —
+Other current assets | 2,582 | 2,493 | 2,645
+Total current assets | 82,226 | 90,360 | 80,697
+Property, plant & equipment, net | 19,750 | 22,388 | 21,013
+Right of use assets | 2,381 | 4,024 | 2,984
+Intangible assets | 291 | 771 | 355
+Long-term investments - rabbi trust | 4,569 | 5,637 | 4,991
+Long-term notes receivable | 709 | 1,011 | 885
+Deferred income taxes | 486 | 465 | 503
+Other assets | 496 | 593 | 562
+Total assets | $ | 110,908 | $ | 125,249 | $ | 111,990
+Current liabilities
+Lines of credit - current | $ | 13,523 | $ | 11,257 | $ | 12,129
+Accounts payable - trade | 26,217 | 29,663 | 25,730
+Accounts payable - capital expenditures | 30 | 38 | 236
+Operating lease liability - current | 660 | 1,609 | 956
+Deferred compensation - current | 1,535 | 1,415 | 1,477
+Deferred revenue | 245 | 889 | 281
+Accrued expenses | 5,235 | 5,203 | 4,103
+Accrued restructuring | 11 | 283 | 47
+Income taxes payable - current | 163 | 899 | —
+Total current liabilities | 47,619 | 51,256 | 44,959
+Line of credit - long-term | — | 7,025 | 7,000
+Operating lease liability - long-term | 803 | 1,477 | 1,027
+Income taxes payable - long-term | 1,048 | 845 | 983
+Deferred income taxes | 2,504 | 5,395 | 4,883
+Deferred compensation - long-term | 4,593 | 5,664 | 4,991
+Total liabilities | 56,567 | 71,662 | 63,843
+Shareholders' equity | 54,341 | 53,587 | 48,147
+Total liabilities and shareholders' equity | $ | 110,908 | $ | 125,249 | $ | 111,990
+Shares outstanding | 12,802 | 12,663 | 12,663
+* Derived from audited financial statements.
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 7
+December 9, 2026
+CULP, INC.
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+FOR THE SIX MONTHS ENDED NOVEMBER 1, 2026 AND NOVEMBER 2, 2025
+Unaudited
+(Amounts in Thousands)
+SIX MONTHS ENDED
+Amounts
+November 1, | November 2,
+2026 | 2025
+Cash flows from operating activities:
+Net income (loss) | $ | 6,024 | $ | (4,537 | )
+Adjustments to reconcile net income (loss) to net cash provided by (used in) operating activities:
+Depreciation | 1,809 | 2,168
+Non-cash inventory charge | 807 | 976
+Amortization | 66 | 192
+Stock-based compensation | 279 | 333
+Deferred income taxes | (2,362 | ) | 412
+Realized gain on sale of investments (rabbi trust) | (22 | ) | (3 | )
+Loss (gain) on sale of equipment | 9 | (4 | )
+Non-cash restructuring credit | — | (3,601 | )
+Foreign currency exchange loss | 728 | 518
+Changes in assets and liabilities:
+Accounts receivable | 1,100 | 1,240
+Inventories | 3,253 | (1,512 | )
+Other current assets | 84 | 494
+Other assets | 24 | 104
+Accounts payable - trade | 120 | 2,065
+Deferred revenue | (36 | ) | 467
+Accrued restructuring | (36 | ) | (328 | )
+Accrued expenses and deferred compensation | 837 | 376
+Income taxes | 88 | (526 | )
+Net cash provided by (used in) operating activities | 12,772 | (1,166 | )
+Cash flows from investing activities:
+Capital expenditures | (775 | ) | (218 | )
+Proceeds from the sale of equipment | 14 | 979
+Proceeds from note receivable | 180 | 180
+Proceeds from the sale of investments (rabbi trust) | 582 | 479
+Purchase of investments (rabbi trust) | (202 | ) | (254 | )
+Net cash (used in) provided by investing activities | (201 | ) | 1,166
+Cash flows from financing activities:
+Proceeds from lines of credit | 6,152 | 8,049
+Payments on lines of credit | (12,115 | ) | (2,715 | )
+Payment of debt issuance costs | — | (169 | )
+Common stock surrendered for withholding taxes payable | (103 | ) | (76 | )
+Net cash (used in) provided by financing activities | (6,066 | ) | 5,089
+Effect of foreign currency exchange rate changes on cash and cash equivalents | (61 | ) | 10
+Increase in cash and cash equivalents | 6,444 | 5,099
+Cash and cash equivalents at beginning of year | 8,273 | 5,629
+Cash and cash equivalents at end of period | $ | 14,717 | $ | 10,728
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 8
+December 9, 2026
+CULP, INC.
+STATEMENTS OF NET SALES AND GROSS PROFIT BY SEGMENT
+FOR THE THREE AND SIX MONTHS ENDED NOVEMBER 1, 2026 AND NOVEMBER 2, 2025
+Unaudited
+(Amounts in Thousands)
+THREE MONTHS ENDED
+Amounts | Percent of Total Sales
+November 1, | November 2, | % Over | November 1, | November 2,
+Net Sales by Segment | 2026 | 2025 | (Under) | 2026 | 2025
+Bedding | $ | 31,260 | $ | 30,763 | 1.6 | % | 59.6 | % | 57.8 | %
+Upholstery | 21,226 | 22,439 | (5.4 | )% | 40.4 | % | 42.2 | %
+Net Sales | $ | 52,486 | $ | 53,202 | (1.3 | )% | 100.0 | % | 100.0 | %
+Gross Profit by Segment | Gross Margin
+Bedding | $ | 5,482 | $ | 3,102 | 76.7 | % | 17.5 | % | 10.1 | %
+Upholstery | 3,602 | 3,611 | (0.2 | )% | 17.0 | % | 16.1 | %
+Total Segment Gross Profit | 9,084 | 6,713 | 35.3 | % | 17.3 | % | 12.6 | %
+Restructuring related charge (1) | — | (931 | ) | (100.0 | )% | 0.0 | % | (1.7 | )%
+Gross Profit | $ | 9,084 | $ | 5,782 | 57.1 | % | 17.3 | % | 10.9 | %
+Notes
+(1) During the three-month period ended November 2, 2025, restructuring related charges recorded in cost of sales represented losses on the disposal, valuation, and markdowns of inventory related to the consolidation of our North American bedding operations and the consolidation of certain facilities related to transforming our operating model to one integrated Culp-branded business to reduce fixed costs.
+SIX MONTHS ENDED
+Amounts | Percent of Total Sales
+November 1, | November 2, | % Over | November 1, | November 2,
+Net Sales by Segment | 2026 | 2025 | (Under) | 2026 | 2025
+Bedding | $ | 63,010 | $ | 58,809 | 7.1 | % | 59.2 | % | 56.6 | %
+Upholstery | 43,449 | 45,084 | (3.6 | )% | 40.8 | % | 43.4 | %
+Net Sales | $ | 106,459 | $ | 103,893 | 2.5 | % | 100.0 | % | 100.0 | %
+Gross Profit by Segment | Gross Margin
+Bedding | $ | 9,790 | $ | 6,044 | 62.0 | % | 15.5 | % | 10.3 | %
+Upholstery | 7,732 | 7,897 | (2.1 | )% | 17.8 | % | 17.5 | %
+Total Segment Gross Profit | 17,522 | 13,941 | 25.7 | % | 16.5 | % | 13.4 | %
+Tariff refunds (1) | 6,940 | — | 100.0 | % | 6.5 | % | 0.0 | %
+Restructuring related charge (2) | — | (931 | ) | (100.0 | )% | 0.0 | % | (0.9 | )%
+Gross Profit | $ | 24,462 | $ | 13,010 | 88.0 | % | 23.0 | % | 12.5 | %
+Notes
+(1) During the six-month period ended November 1, 2026, the $6.9 million of cash proceeds reflects the final approval of our tariff refund claims by the U.S. Customs and Border Protection Agency. The $6.9 million excludes interest and was recorded within cost of sales in the Consolidated Statement of Net Income for the six months ended November 1, 2026.
+(2) During the six-month period ended November 2, 2025, restructuring related charges recorded in cost of sales represented losses
+on the disposal, valuation, and markdowns of inventory related to the consolidation of our North American bedding operations and
+the consolidation of certain facilities related to transforming our operating model to one integrated Culp branded business to reduce
+fixed costs.
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 9
+December 9, 2026
+CULP, INC.
+RECONCILIATIONS OF NON-GAAP FINANCIAL MEASURES
+Unaudited
+(Amounts in Thousands)
+RECONCILIATION OF NET CASH (DEBT)
+Amounts
+November 1, | November 2, | * May 3,
+2026 | 2025 | 2026
+Cash:
+Cash and cash equivalents | $ | 14,717 | $ | 10,728 | $ | 8,273
+Debt:
+Lines of credit - current | (13,523 | ) | (11,257 | ) | (12,129 | )
+Line of credit - long-term | — | (7,025 | ) | (7,000 | )
+Total debt | $ | (13,523 | ) | $ | (18,282 | ) | $ | (19,129 | )
+Net cash (debt) position | $ | 1,194 | $ | (7,554 | ) | $ | (10,856 | )
+* Derived from audited financial statements
+RECONCILIATION OF ADJUSTED FREE CASH FLOW
+SIX MONTHS ENDED
+Amounts
+November 1, | November 2,
+2026 | 2025
+Net cash provided by (used in) operating activities | $ | 12,772 | $ | (1,166 | )
+Minus: Capital expenditures | (775 | ) | (218 | )
+Free Cash Flow | 11,997 | (1,384 | )
+Plus: Proceeds from the sale of equipment | 14 | 979
+Plus: Proceeds from note receivable | 180 | 180
+Plus: Proceeds from the sale of investments (rabbi trust) | 582 | 479
+Minus: Purchase of investments (rabbi trust) | (202 | ) | (254 | )
+Effects of foreign currency exchange rate changes on cash and cash equivalents | (61 | ) | 10
+Adjusted Free Cash Flow | $ | 12,510 | $ | 10
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 10
+December 9, 2026
+CULP, INC.
+RECONCILIATIONS OF NON-GAAP FINANCIAL MEASURES (CONTINUED)
+Unaudited
+(Amounts in Thousands)
+RECONCILIATION OF SELECTED INCOME STATEMENT INFORMATION TO ADJUSTED RESULTS
+Three months ended November 2, 2025
+As Reported | Adjusted Results
+November 2, | November 2,
+2025 | Adjustments | 2025
+Net sales | $ | 53,202 | — | $ | 53,202
+Cost of sales (1) | (47,420 | ) | 931 | (46,489 | )
+Gross profit | 5,782 | 931 | 6,713
+Selling, general and administrative expenses | (8,738 | ) | — | (8,738 | )
+Restructuring expense (2) | (499 | ) | 499 | —
+Loss from operations | $ | (3,455 | ) | 1,430 | $ | (2,025 | )
+Notes
+(1) During the three-month period ended November 2, 2025, restructuring related charges recorded in cost of sales represented losses on the disposal, valuation, and markdowns of inventory related to the consolidation of our North American bedding operations and the consolidation of certain facilities related to transforming our operating model to one integrated Culp branded business to reduce fixed costs.
+(2) During the three-month period ended November 2, 2025, restructuring expense mostly represented charges related to transforming our operating model and the consolidation of certain facilities to further reduce fixed costs.
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 11
+December 9, 2026
+CULP, INC.
+RECONCILIATIONS OF NON-GAAP FINANCIAL MEASURES (CONTINUED)
+Unaudited
+(Amounts in Thousands)
+Six months ended November 1, 2026
+As Reported | Adjusted Results
+November 1, | November 1,
+2026 | Adjustments | 2026
+Net sales | $ | 106,459 | — | $ | 106,459
+Cost of sales (1) | (81,997 | ) | (6,940 | ) | (88,937 | )
+Gross profit | 24,462 | (6,940 | ) | 17,522
+Selling, general and administrative expenses | (17,157 | ) | — | (17,157 | )
+Income from operations | $ | 7,305 | (6,940 | ) | $ | 365
+Notes
+(1) During the six-month period ended November 1, 2026, the $6.9 million of cash proceeds reflects the final approval of our tariff refund claims by the U.S. Customs and Border Protection Agency. The $6.9 million excludes interest and was recorded within cost of sales in the Consolidated Statement of Net Income for the six months ended November 1, 2026.
+Six months ended November 2, 2025
+As Reported | Adjusted Results
+November 2, | November 2,
+2025 | Adjustments | 2025
+Net sales | $ | 103,893 | — | $ | 103,893
+Cost of sales (1) | (90,883 | ) | 931 | (89,952 | )
+Gross profit | 13,010 | 931 | 13,941
+Selling, general and administrative expenses | (17,858 | ) | — | (17,858 | )
+Restructuring credit (2) | 3,010 | (3,010 | ) | —
+Loss from operations | $ | (1,838 | ) | (2,079 | ) | $ | (3,917 | )
+Notes
+(1) During the six-month period ended November 2, 2025, restructuring related charges recorded in cost of sales represented losses
+on the disposal, valuation, and markdowns of inventory related to the consolidation of our North American bedding operations and
+the consolidation of certain facilities related to transforming our operating model to one integrated Culp branded business to reduce
+fixed costs.
+(2) During the six-month period ended November 2, 2025, restructuring credit mostly represented a gain from the sale of the
+manufacturing facility located in Quebec, Canada totaling $4.0 million, partially offset by charges related to transforming our
+operating model and the consolidation of certain facilities to further reduce fixed costs.
+CULP Announces Results for Second Quarter Fiscal 2027
+Page 12
+December 9, 2026
+CULP, INC.
+RECONCILIATIONS OF NON-GAAP FINANCIAL MEASURES (CONTINUED)
+Unaudited
+(Amounts in Thousands)
+RECONCILIATION OF ADJUSTED EBITDA
+Quarter Ended | Quarter Ended | Quarter Ended | Quarter Ended | Trailing 12 Months | Six Months Ended
+February 1, | May 3, | August 2, | November 1, | November 1, | November 1,
+2026 | 2026 | 2026 | 2026 | 2026 | 2026
+Net (loss) income | $ | (3,432 | ) | $ | (2,242 | ) | $ | 5,981 | $ | 43 | $ | 350 | $ | 6,024
+Income tax expense | 292 | 58 | 868 | 128 | 1,346 | 996
+Interest (income) expense, net | (192 | ) | (19 | ) | 20 | (73 | ) | (264 | ) | (53 | )
+Depreciation expense | 974 | 963 | 911 | 898 | 3,746 | 1,809
+Amortization expense | 96 | 33 | 29 | 37 | 195 | 66
+EBITDA | (2,262 | ) | (1,207 | ) | 7,809 | 1,033 | 5,373 | 8,842
+Restructuring expense | 584 | 102 | — | — | 686 | —
+Resolution of legal matter | (1,000 | ) | — | (814 | ) | — | (1,814 | ) | (814 | )
+Tariff refunds | — | — | (6,940 | ) | — | (6,940 | ) | (6,940 | )
+Stock-based compensation | 129 | 163 | 150 | 129 | 571 | 279
+Foreign currency exchange loss (1) | 369 | 382 | 360 | 368 | 1,479 | 728
+Adjusted EBITDA | $ | (2,180 | ) | $ | (560 | ) | $ | 565 | $ | 1,530 | $ | (645 | ) | $ | 2,095
+% Net Sales | (4.5 | )% | (1.1 | )% | 1.0 | % | 2.9 | % | (0.3 | )% | 2.0 | %
+Quarter Ended | Quarter Ended | Quarter Ended | Quarter Ended | Trailing 12 Months | Six Months Ended
+January 26, | April 27, | August 3, | November 2, | November 2, | November 2,
+2025 | 2025 | 2025 | 2025 | 2025 | 2025
+Net loss | $ | (4,126 | ) | $ | (2,073 | ) | $ | (231 | ) | $ | (4,306 | ) | $ | (10,736 | ) | $ | (4,537 | )
+Income tax expense (benefit) | 446 | (243 | ) | 1,369 | 207 | 1,779 | 1,576
+Interest income, net | (192 | ) | (44 | ) | (52 | ) | (50 | ) | (338 | ) | (102 | )
+Depreciation expense | 1,211 | 1,152 | 1,111 | 1,057 | 4,531 | 2,168
+Amortization expense | 101 | 104 | 95 | 97 | 397 | 192
+EBITDA | (2,560 | ) | (1,104 | ) | 2,292 | (2,995 | ) | (4,367 | ) | (703 | )
+Restructuring expense (credit) | 1,655 | 1,422 | (3,509 | ) | 499 | 67 | (3,010 | )
+Restructuring related charge | 624 | 113 | — | 931 | 1,668 | 931
+Stock-based compensation | 158 | 128 | 156 | 177 | 619 | 333
+Foreign currency exchange loss (gain) (1) | (334 | ) | (48 | ) | 122 | 396 | 136 | 518
+Adjusted EBITDA | $ | (457 | ) | $ | 511 | $ | (939 | ) | $ | (992 | ) | $ | (1,877 | ) | $ | (1,931 | )
+% Net Sales | (0.9 | )% | 1.0 | % | (1.9 | )% | (1.9 | )% | (0.9 | )% | (1.9 | )%
+Notes
+(1) Represents non-cash foreign currency exchange loss (gain) related to the remeasurement of assets and liabilities denominated in currencies other than the U.S. dollar. Beginning in the quarter ended November 2, 2025, we modified our presentation of adjusted EBITDA to exclude this measure. We believe this change enhances investor insight into our operational performance by excluding the non-cash impact of changes in foreign currency exchange rates. In order to facilitate comparisons among periods, we have applied this modified definition of adjusted EBITDA to all periods presented.

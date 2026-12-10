@@ -2574,5 +2574,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/a20261031-brazeincxq327ear.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1676238/000167623826000047/0001676238-26-000047-index.htm",
     "saved_at": "2026-12-10T06:07:26+08:00"
+  },
+  {
+    "cik": "812011",
+    "company": "VAIL RESORTS INC",
+    "accession": "0000812011-26-000180",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 275.943,
+        "unit": "USD millions",
+        "quote": "Total net revenue | 275,943 | 271,029"
+      },
+      "operating_income": {
+        "value": -232.57,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (232,570) | (209,821)"
+      },
+      "net_income": {
+        "value": -207.959,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to Vail Resorts, Inc. | $ | (207,959) | $ | (186,752)"
+      },
+      "diluted_eps": {
+        "value": -5.83,
+        "unit": "USD per share",
+        "quote": "Diluted net loss per share attributable to Vail Resorts, Inc. | $ | (5.83)"
+      }
+    },
+    "guidance": {
+      "text": "Vail Resorts reaffirmed its fiscal 2027 guidance for net income attributable to Vail Resorts, Inc. of $158 million to $233 million.",
+      "quote": "Net income attributable to Vail Resorts, Inc. of $158 million to $233 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The first quarter reflected strong summer demand in North America, partly offset by weather problems in Australia.",
+        "quote": "Our first quarter reflected strong summer demand across our North American resorts, partially offset by weather-related challenges in Australia."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "Management reaffirms fiscal 2027 guidance, which expects lift ticket visitation to recover.",
+        "quote": "We are reaffirming our fiscal 2027 guidance, which reflects an expected recovery in lift ticket visitation after last season's conditions likely impacted advance commitment demand across the industry."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Management says uncertainty remains about how the coming ski season will play out.",
+        "quote": "Following one of the most challenging ski seasons in the history of the Western United States, uncertainty remains around how this season will play out."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO cites strong summer demand and reaffirms guidance, but notes weather problems in Australia and that uncertainty remains about the season."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/812011-0000812011-26-000180.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/a20261031pressrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/0000812011-26-000180-index.htm",
+    "saved_at": "2026-12-11T06:09:23+08:00"
+  },
+  {
+    "cik": "723603",
+    "company": "CULP INC",
+    "accession": "0001193125-26-492065",
+    "release_date": "2026-12-09",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 52.486,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 52,486 | $ | 53,202"
+      },
+      "operating_income": {
+        "value": 0.637,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 637 | (3,455"
+      },
+      "net_income": {
+        "value": 0.043,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 43 | $ | (4,306"
+      },
+      "diluted_eps": {
+        "value": 0.0,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per share - diluted | $ | 0.00 | $ | (0.34"
+      }
+    },
+    "guidance": {
+      "text": "Culp expects solid sales growth in the second half of fiscal 2027, with bedding sales growing by a mid to high single-digit rate in the third quarter.",
+      "quote": "solid year-over-year sales growth in the second half of fiscal 2027 to drive increased sales for the full year, with the bedding business expected to continue outperforming industry revenue trends and deliver mid to high single-digit year-over-year sales growth in the third quarter."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Bedding revenue grew nearly 2% in the quarter and more than 7% in the first half.",
+        "quote": "Revenue grew nearly 2% for the quarter and more than 7% for the first half of the year"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "Consolidated gross profit rose substantially and the company returned to operating and net profit.",
+        "quote": "Consolidated gross profit increased substantially, and we returned to profitability at both the operating and net income levels."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "Industry demand remains at trough-like levels, and the company is not relying on a market recovery.",
+        "quote": "However, the industry demand backdrop remains at trough-like levels, and we are not relying on a market recovery to drive further progress."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO is very pleased with the quarter and the return to profit, while noting that industry demand remains at trough-like levels."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/723603-0001193125-26-492065.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/culp-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/0001193125-26-492065-index.htm",
+    "saved_at": "2026-12-11T06:09:23+08:00"
   }
 ]

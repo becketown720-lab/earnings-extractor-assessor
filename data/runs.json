@@ -6750,5 +6750,159 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-12T06:37:57+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-12-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 6,
+      "total": 7,
+      "failures": [
+        {
+          "name": "SABINE ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 7,
+      "checked": 7,
+      "rechecks": 5,
+      "confirmed": 7,
+      "mismatch": 0,
+      "cannot_check": 21
+    },
+    "companies": [
+      {
+        "cik": "711404",
+        "company": "COOPER COMPANIES, INC.",
+        "accession": "0001628280-26-077124",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 3,
+        "mismatch": 0,
+        "cannot_check": 1,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "710752",
+        "company": "SABINE ROYALTY TRUST",
+        "accession": "0001193125-26-487939",
+        "period_label": "monthly distribution for December 2026 (no quarterly results)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "74046",
+        "company": "Oil-Dri Corp of America",
+        "accession": "0001628280-26-077706",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "751365",
+        "company": "VIRCO MFG CORPORATION",
+        "accession": "0001628280-26-077670",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "723603",
+        "company": "CULP INC",
+        "accession": "0001193125-26-492065",
+        "period_label": "quarter ended 1 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1836833",
+        "company": "Planet Labs PBC",
+        "accession": "0001193125-26-493171",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 2,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1528849",
+        "company": "RH",
+        "accession": "0001104659-26-136259",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 2
+        }
+      }
+    ],
+    "headline": "Checked 7 extractions: 7 figures confirmed, 0 mismatches, 21 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-12T06:09:18+08:00",
+      "watch_brief": "briefs/2026-12-12-watch.md",
+      "brief_says": 19,
+      "saved_for_run": 19,
+      "match": true
+    },
+    "offline": false
   }
 ]

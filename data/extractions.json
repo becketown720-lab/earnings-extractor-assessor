@@ -2700,5 +2700,96 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/culp-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/723603/000119312526492065/0001193125-26-492065-index.htm",
     "saved_at": "2026-12-11T06:09:23+08:00"
+  },
+  {
+    "cik": "1836833",
+    "company": "Planet Labs PBC",
+    "accession": "0001193125-26-493171",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 107.07,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 107,070"
+      },
+      "operating_income": {
+        "value": -22.121,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (22,121 | )"
+      },
+      "net_income": {
+        "value": -16.827,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (16,827 | )"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Basic and diluted net loss per share attributable to common stockholders | $ | (0.05 | )"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, ending 31 January 2027, Planet expects revenue of about $113 million to $118 million.",
+      "quote": "For the fourth quarter of fiscal year 2027, ending January 31, 2027, Planet expects revenue to be in the range of approximately $113 million to $118 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says third-quarter revenue was $107 million, up 32% year on year, with strong gross margins.",
+        "quote": "Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says Planet signed its largest deal so far in November, a €450 million contract expansion with a European defence customer.",
+        "quote": "our momentum continued into November, when we signed the largest deal in Planet’s history, a €450 million contract expansion with a European Defense & Intelligence customer"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CFO says strong revenue growth is turning into significant operating leverage.",
+        "quote": "Our robust top-line performance is translating to significant operating leverage, as we deliver at scale for our customers and focus on durable, profitable growth."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO says the balance sheet lets Planet invest in growth while generating cash over the long term.",
+        "quote": "our strong balance sheet allow us the visibility and strategic flexibility to confidently invest behind our core growth initiatives while continuing to drive sustainable, long-term cash flow generation."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter outstanding and the CFO speaks of significant operating leverage and confident investment."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1836833-0001193125-26-493171.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/0001193125-26-493171-index.htm",
+    "saved_at": "2026-12-12T06:09:18+08:00"
+  },
+  {
+    "cik": "1528849",
+    "company": "RH",
+    "accession": "0001104659-26-136259",
+    "release_date": "2026-12-10",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/1528849-0001104659-26-136259.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/0001104659-26-136259-index.htm",
+    "saved_at": "2026-12-12T06:09:18+08:00"
   }
 ]

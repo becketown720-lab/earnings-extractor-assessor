@@ -1,0 +1,21 @@
+Company: RH (CIK 1528849)
+Accession: 0001104659-26-136259
+Results released: 2026-12-10
+Press release: https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/0001104659-26-136259-index.htm
+Saved: 2026-12-12T06:09:18+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 rh-ex99d1.htm EX-99.1
+Exhibit 99.1
+RH REPORTS THIRD QUARTER FISCAL 2026 RESULTS
+CORTE MADERA, Calif.--(BUSINESS WIRE)--RH (NYSE: RH) has released its financial results for the third quarter ended October 31, 2026, in a shareholder letter from Chairman and Chief Executive Officer Gary Friedman, available on the Investor Relations section of its website at ir.rh.com.
+RH leadership will host a live conference call and audio webcast at 2:00 pm Pacific Time (5:00 pm Eastern Time) today. The live conference call may be accessed by dialing 833.461.5787 or 585.542.9983 for international callers (meeting ID: 999 257 734). The call and replay can also be accessed via audio webcast at ir.rh.com.
+ABOUT RH
+RH (NYSE: RH) is a global curator of design, taste and style in the luxury lifestyle market. Operating across the United States, Canada, the United Kingdom and Europe, the Company offers collections through its retail galleries, sourcebooks and online at RH.com, with integrated hospitality experiences in galleries throughout the United States and internationally.
+CONTACTS
+PRESS CONTACT
+truthgroup@RH.com
+INVESTOR RELATIONS CONTACT
+Allison Malkin, 203.682.8225, allison.malkin@icrinc.com
+1

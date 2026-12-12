@@ -2791,5 +2791,83 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/rh-ex99d1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/0001104659-26-136259-index.htm",
     "saved_at": "2026-12-12T06:09:18+08:00"
+  },
+  {
+    "cik": "1490349",
+    "company": "PhenixFIN Corp",
+    "accession": "0001213900-26-128649",
+    "release_date": "2026-12-11",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says the portfolio performed well in fiscal 2026, with NAV per share growing to $86.04.",
+        "quote": "In fiscal year 2026, the portfolio performed well, with continued growth in NAV per share to $86.04."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO credits the platform companies, strong credit performance and accretive share repurchases for the performance.",
+        "quote": "Performance was supported by solid contributions from our platform companies, strong credit performance, and accretive share repurchases."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says NAV per share return since internalisation in 2021 is about 68%, roughly 10% a year, including dividends.",
+        "quote": "Since internalization on January 1, 2021, we have generated a total NAV per share return of approximately 68%, or roughly 10% compounded annually, inclusive of dividends."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the portfolio performed well, with solid contributions and strong credit performance, and mentions no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1490349-0001213900-26-128649.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/ea031500701ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/0001213900-26-128649-index.htm",
+    "saved_at": "2026-12-13T06:09:23+08:00"
+  },
+  {
+    "cik": "6207",
+    "company": "AMREP CORP.",
+    "accession": "0001104659-26-136577",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 10.483,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 10,483,000 | $ | 9,398,000"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 1.366,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 1,366,000 | $ | 1,200,000"
+      },
+      "diluted_eps": {
+        "value": 0.25,
+        "unit": "USD per share",
+        "quote": "Earnings per share – diluted | $ | 0.25 | $ | 0.22"
+      }
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/6207-0001104659-26-136577.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/0001104659-26-136577-index.htm",
+    "saved_at": "2026-12-13T06:09:23+08:00"
   }
 ]

@@ -1,0 +1,25 @@
+Company: MAYS J W INC (CIK 54187)
+Accession: 0001206774-26-000636
+Results released: 2026-12-14
+Press release: https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/mays4730371-ex99i.htm
+Filing: https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/0001206774-26-000636-index.htm
+Saved: 2026-12-16T06:09:21+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.I 2 mays4730371-ex99i.htm PRESS RELEASE DATED DECEMBER 09, 2026
+Exhibit 99(i)
+Press Release
+From
+J. W. Mays, Inc.
+Publicity Department
+9 Bond Street
+Brooklyn, NY 11201
+718 624 7400
+J. W. MAYS, INC.
+REPORTS ON OPERATIONS
+FOR THREE MONTHS ENDED OCTOBER 31, 2026
+J. W. Mays, Inc. today reported its financial results for the three months ended October 31, 2026.
+Revenues from Operations for the three months ended October 31, 2026 were $5,558,088 compared to revenues of $5,251,414 in the comparable 2025 three-month period.
+Net loss for the three months ended October 31, 2026 was $(96,416), or $(.05) per share, compared to net loss of $(334,027), or $(.17) per share, in the comparable 2025 three month period.
+* * *
+Dated: | December 09, 2026

@@ -2869,5 +2869,101 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/0001104659-26-136577-index.htm",
     "saved_at": "2026-12-13T06:09:23+08:00"
+  },
+  {
+    "cik": "771856",
+    "company": "CHAMPIONS ONCOLOGY, INC.",
+    "accession": "0001628280-26-079042",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 16.171,
+        "unit": "USD millions",
+        "quote": "Oncology revenue | $ | 16,171"
+      },
+      "operating_income": {
+        "value": 0.233,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 233"
+      },
+      "net_income": {
+        "value": 0.222,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 222"
+      },
+      "diluted_eps": {
+        "value": 0.02,
+        "unit": "USD per share",
+        "quote": "EPS – diluted, GAAP | $ | 0.02"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says second-quarter revenue rose 8% year over year to $16.2 million and the oncology services margin improved to 55%.",
+        "quote": "Second quarter revenue increased 8% year over year to $16.2 million, while oncology services margin improved to 55%."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says the company had positive Adjusted EBITDA for the sixth quarter in a row and also reported GAAP net income.",
+        "quote": "We generated positive Adjusted EBITDA for the sixth consecutive quarter, while also reporting GAAP net income."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CEO says investments in Data and radioligand work are starting to show benefits through better margins and profitability.",
+        "quote": "We're beginning to see the benefits"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO expects growth in core research services and a rising Data contribution to sustain the trend through the rest of the fiscal year.",
+        "quote": "we believe we're well positioned to sustain this positive trajectory through the remainder of the fiscal year."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO speak of continued progress, improving margins and profitability, and expect to sustain the trend."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/771856-0001628280-26-079042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/csbr8-k10312026ex991xq2.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/0001628280-26-079042-index.htm",
+    "saved_at": "2026-12-16T06:09:21+08:00"
+  },
+  {
+    "cik": "54187",
+    "company": "MAYS J W INC",
+    "accession": "0001206774-26-000636",
+    "release_date": "2026-12-14",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 5.558088,
+        "unit": "USD millions",
+        "quote": "Revenues from Operations for the three months ended October 31, 2026 were $5,558,088"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": -0.096416,
+        "unit": "USD millions",
+        "quote": "Net loss for the three months ended October 31, 2026 was $(96,416)"
+      },
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/54187-0001206774-26-000636.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/mays4730371-ex99i.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/0001206774-26-000636-index.htm",
+    "saved_at": "2026-12-16T06:09:21+08:00"
   }
 ]

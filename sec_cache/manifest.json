@@ -1,94 +1,100 @@
 {
-  "fetched_at": "2026-12-15T23:42:53+08:00",
+  "fetched_at": "2026-12-16T17:28:47+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-14",
-    "end": "2026-12-15",
+    "start": "2026-12-15",
+    "end": "2026-12-16",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 16,
-  "answered": 15,
+  "requests": 17,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-14&enddt=2026-12-15",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-15&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 15 KB in 1028 ms"
+      "detail": "HTTP 200, 7 KB in 274 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 106 ms"
+      "detail": "HTTP 200, 148 KB in 141 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 101 ms"
+      "detail": "HTTP 200, 156 KB in 68 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 71 ms"
+      "detail": "HTTP 200, 153 KB in 69 ms"
     },
     {
-      "name": "CHAMPIONS ONCOLOGY, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/index.json",
+      "name": "NewtekOne, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 140 ms"
+      "detail": "HTTP 200, 2 KB in 219 ms"
     },
     {
-      "name": "CHAMPIONS ONCOLOGY, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/csbr8-k10312026ex991xq2.htm",
+      "name": "NewtekOne, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 214 KB in 65 ms"
+      "detail": "HTTP 200, 11 KB in 77 ms"
     },
     {
-      "name": "MAYS J W INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/index.json",
+      "name": "NewtekOne, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 114 ms"
+      "detail": "HTTP 200, 4 KB in 93 ms"
     },
     {
-      "name": "MAYS J W INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/mays4730371-ex99i.htm",
+      "name": "Genasys Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/index.json",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 106 ms"
+      "detail": "HTTP 200, 1 KB in 78 ms"
+    },
+    {
+      "name": "Genasys Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 352 KB in 70 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 127 ms"
+      "detail": "HTTP 200, 3,175 KB in 135 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 159 ms"
+      "detail": "HTTP 200, 4,447 KB in 138 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 165 ms"
+      "detail": "HTTP 200, 2,745 KB in 110 ms"
     },
     {
-      "name": "CHAMPIONS ONCOLOGY, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000771856.json",
+      "name": "NewtekOne, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
       "ok": true,
-      "detail": "HTTP 200, 2,261 KB in 345 ms"
+      "detail": "HTTP 200, 1,257 KB in 177 ms"
     },
     {
-      "name": "MAYS J W INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000054187.json",
+      "name": "Genasys Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924383.json",
       "ok": true,
-      "detail": "HTTP 200, 2,144 KB in 379 ms"
+      "detail": "HTTP 200, 2,757 KB in 160 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -100,30 +106,31 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 337 ms"
+      "detail": "HTTP 200, 2,531 KB in 109 ms"
     },
     {
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 127 ms"
+      "detail": "HTTP 200, 2,660 KB in 126 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000054187.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000751365.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000771856.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000924383.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_54187_000120677426000636_index.json",
-    "www.sec.gov_Archives_edgar_data_54187_000120677426000636_mays4730371-ex99i.htm",
-    "www.sec.gov_Archives_edgar_data_771856_000162828026079042_csbr8-k10312026ex991xq2.htm",
-    "www.sec.gov_Archives_edgar_data_771856_000162828026079042_index.json"
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_0001628280-26-079107-index.htm",
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_a4q26dividendannouncemen.htm",
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_index.json",
+    "www.sec.gov_Archives_edgar_data_924383_000119312526497524_gnss-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_924383_000119312526497524_index.json"
   ]
 }

@@ -2965,5 +2965,96 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/mays4730371-ex99i.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000636/0001206774-26-000636-index.htm",
     "saved_at": "2026-12-16T06:09:21+08:00"
+  },
+  {
+    "cik": "1587987",
+    "company": "NewtekOne, Inc.",
+    "accession": "0001628280-26-079107",
+    "release_date": "2026-12-15",
+    "period_end": "2026-09-30",
+    "period_label": "dividend declaration, December 2026 (no quarterly results)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/1587987-0001628280-26-079107.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+    "saved_at": "2026-12-17T06:09:19+08:00"
+  },
+  {
+    "cik": "924383",
+    "company": "Genasys Inc.",
+    "accession": "0001193125-26-497524",
+    "release_date": "2026-12-15",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 21.384,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 21,384"
+      },
+      "operating_income": {
+        "value": 6.771,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 6,771"
+      },
+      "net_income": {
+        "value": 6.272,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 6,272"
+      },
+      "diluted_eps": {
+        "value": 0.14,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per common share - diluted | $ | 0.14"
+      }
+    },
+    "guidance": {
+      "text": "Genasys expects fiscal 2027 to be another solid year, with record revenue and record adjusted EBITDA.",
+      "quote": "our backlog, the orders we've received since year end, and a robust pipeline give us confidence in delivering record revenue and adjusted EBITDA"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2026 revenue grew 50% to a record $61.2 million.",
+        "quote": "Revenue grew 50% to a record $61.2 million, and we delivered our first full year of positive operating income since fiscal 2021."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CEO says two years of disciplined cost management now show in the margins.",
+        "quote": "Two years of disciplined cost management are now evident in our margins, and demand for our solutions continues to expand, with record bookings and orders from six continents."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects fiscal 2027 to be another solid year, while the company still works with PREPA on payments it is owed.",
+        "quote": "Looking ahead, we expect fiscal 2027 to be another solid year. While we continue to work with PREPA with respect to the payments we are owed under our Puerto Rico program"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects the software business to keep moving towards breakeven.",
+        "quote": "We also expect our software business to continue its progress toward breakeven, an important step toward a more predictable, recurring revenue base."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls fiscal 2026 a turning point and expects record revenue in 2027, while noting payments still owed under the Puerto Rico programme."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/924383-0001193125-26-497524.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
+    "saved_at": "2026-12-17T06:09:19+08:00"
   }
 ]

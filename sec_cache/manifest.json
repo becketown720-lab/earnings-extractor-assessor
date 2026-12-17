@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T09:45:24+08:00",
+  "fetched_at": "2026-12-17T09:54:58+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,79 +16,79 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 77 ms"
+      "detail": "HTTP 200, 10 KB in 114 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 47 ms"
+      "detail": "HTTP 200, 149 KB in 209 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 18 ms"
+      "detail": "HTTP 200, 156 KB in 67 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 19 ms"
+      "detail": "HTTP 200, 153 KB in 113 ms"
     },
     {
       "name": "TORO CO filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 123 ms"
+      "detail": "HTTP 200, 1 KB in 174 ms"
     },
     {
       "name": "TORO CO press release",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc12162026exhibit991.htm",
       "ok": true,
-      "detail": "HTTP 200, 444 KB in 98 ms"
+      "detail": "HTTP 200, 444 KB in 177 ms"
     },
     {
       "name": "SideChannel, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 65 ms"
+      "detail": "HTTP 200, 1 KB in 105 ms"
     },
     {
       "name": "SideChannel, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1022505/000149315226056957/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 62 KB in 69 ms"
+      "detail": "HTTP 200, 62 KB in 106 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 28 ms"
+      "detail": "HTTP 200, 3,175 KB in 83 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 20 ms"
+      "detail": "HTTP 200, 4,447 KB in 102 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 22 ms"
+      "detail": "HTTP 200, 2,745 KB in 185 ms"
     },
     {
       "name": "TORO CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000737758.json",
       "ok": true,
-      "detail": "HTTP 200, 3,682 KB in 122 ms"
+      "detail": "HTTP 200, 3,682 KB in 187 ms"
     },
     {
       "name": "SideChannel, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001022505.json",
       "ok": true,
-      "detail": "HTTP 200, 1,582 KB in 297 ms"
+      "detail": "HTTP 200, 1,582 KB in 181 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -100,19 +100,19 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 93 ms"
+      "detail": "HTTP 200, 2,531 KB in 117 ms"
     },
     {
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 205 ms"
+      "detail": "HTTP 200, 2,660 KB in 213 ms"
     },
     {
       "name": "Genasys Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924383.json",
       "ok": true,
-      "detail": "HTTP 200, 2,757 KB in 314 ms"
+      "detail": "HTTP 200, 2,757 KB in 109 ms"
     }
   ],
   "files": [

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:49:44+08:00",
+  "fetched_at": "2026-12-20T08:00:35+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,73 +16,73 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-19",
       "ok": true,
-      "detail": "HTTP 200, 32 KB in 186 ms"
+      "detail": "HTTP 200, 32 KB in 1102 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 166 ms"
+      "detail": "HTTP 200, 148 KB in 148 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 62 ms"
+      "detail": "HTTP 200, 156 KB in 147 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 88 ms"
+      "detail": "HTTP 200, 153 KB in 124 ms"
     },
     {
       "name": "Forward Industries, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 237 ms"
+      "detail": "HTTP 200, 1 KB in 64 ms"
     },
     {
       "name": "Forward Industries, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
       "ok": true,
-      "detail": "HTTP 200, 154 KB in 146 ms"
+      "detail": "HTTP 200, 154 KB in 103 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 115 ms"
+      "detail": "HTTP 200, 1 KB in 166 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX press release",
       "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/tm2632275d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 100 ms"
+      "detail": "HTTP 200, 7 KB in 67 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 145 ms"
+      "detail": "HTTP 200, 3,175 KB in 208 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 112 ms"
+      "detail": "HTTP 200, 4,447 KB in 227 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 160 ms"
+      "detail": "HTTP 200, 2,745 KB in 196 ms"
     },
     {
       "name": "Forward Industries, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
       "ok": true,
-      "detail": "HTTP 200, 2,358 KB in 325 ms"
+      "detail": "HTTP 200, 2,358 KB in 437 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -100,19 +100,19 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 246 ms"
+      "detail": "HTTP 200, 2,531 KB in 280 ms"
     },
     {
       "name": "VIRCO MFG CORPORATION company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000751365.json",
       "ok": true,
-      "detail": "HTTP 200, 2,660 KB in 467 ms"
+      "detail": "HTTP 200, 2,660 KB in 388 ms"
     },
     {
       "name": "Genasys Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000924383.json",
       "ok": true,
-      "detail": "HTTP 200, 2,757 KB in 124 ms"
+      "detail": "HTTP 200, 2,757 KB in 295 ms"
     }
   ],
   "files": [

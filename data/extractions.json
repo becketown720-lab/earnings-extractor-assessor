@@ -3056,5 +3056,96 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/gnss-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526497524/0001193125-26-497524-index.htm",
     "saved_at": "2026-12-17T06:09:19+08:00"
+  },
+  {
+    "cik": "1661059",
+    "company": "Avere Therapeutics, Inc.",
+    "accession": "0001193125-26-500385",
+    "release_date": "2026-12-17",
+    "period_end": "2026-09-30",
+    "period_label": "merger risk factors, December 2026 (no quarterly results)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/1661059-0001193125-26-500385.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500385/d190678dex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500385/0001193125-26-500385-index.htm",
+    "saved_at": "2026-12-23T06:09:25+08:00"
+  },
+  {
+    "cik": "836690",
+    "company": "INNOVATIVE SOLUTIONS & SUPPORT INC",
+    "accession": "0001104659-26-138117",
+    "release_date": "2026-12-17",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 34.511106,
+        "unit": "USD millions",
+        "quote": "Total net sales | 34,511,106"
+      },
+      "operating_income": {
+        "value": 7.265098,
+        "unit": "USD millions",
+        "quote": "Operating income | 7,265,098"
+      },
+      "net_income": {
+        "value": 4.130527,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 4,130,527"
+      },
+      "diluted_eps": {
+        "value": 0.22,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.22"
+      }
+    },
+    "guidance": {
+      "text": "The company expects a gross margin in the mid-to-high 40% range in fiscal 2027, with a full year of Aydin Displays.",
+      "quote": "The Company expects gross margin in the mid-to-high 40% range in fiscal 2027, reflecting a full year of contribution from Aydin Displays."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fourth quarter revenue rose 55% on last year, including 22% organic growth.",
+        "quote": "We finished fiscal 2026 on a strong note, with fourth quarter revenue up 55% compared to last year, including 22% organic growth"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The release says gross margin fell to 47.4% from 63.2%, a level that had been raised by limited F-16 sales and high-margin software sales last year.",
+        "quote": "Gross margin was 47.4%, down from 63.2%, which was elevated in the fourth quarter of 2025 by limited F-16 sales during the manufacturing transition and high-margin software sales to the air transport market."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The release says operating expenses were almost unchanged as a share of revenue, and that this shows operating leverage.",
+        "quote": "Operating expenses were 26.3% of revenue, up only marginally from 26.2% last year, highlighting the operating leverage in the business."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO is confident in the mid-term target of $250 million in revenue, helped by organic growth and acquisitions.",
+        "quote": "We enter fiscal 2027 with positive momentum and remain confident in our mid-term target of $250 million in revenue, supported by organic growth and strategic acquisitions."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the year finished \"on a strong note\" and that the company enters fiscal 2027 \"with positive momentum\"."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/836690-0001104659-26-138117.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
+    "saved_at": "2026-12-23T06:09:25+08:00"
   }
 ]

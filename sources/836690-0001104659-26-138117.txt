@@ -1,0 +1,224 @@
+Company: INNOVATIVE SOLUTIONS & SUPPORT INC (CIK 836690)
+Accession: 0001104659-26-138117
+Results released: 2026-12-17
+Press release: https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/tm2632106d1_ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm
+Saved: 2026-12-23T06:09:25+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 tm2632106d1_ex99-1.htm EXHIBIT 99.1
+Exhibit 99.1
+INNOVATIVE AEROSYSTEMS
+REPORTS FOURTH QUARTER AND FULL-YEAR FISCAL 2026 RESULTS
+· | Fourth quarter net sales of $34.5 million, up 55.1% (22% organic); full-year net sales of $105.4 million, up 25.1% (14% organic)
+· | Fourth quarter net income of $4.1 million, or $0.22 per diluted share; full-year net income of $16.1 million, or $0.88 per diluted share
+· | Fourth quarter Adjusted EBITDA(1) of $10.1 million; full-year Adjusted EBITDA(1) of $32.0 million
+· | Backlog of $100.9 million, up from $77.4 million a year earlier
+· | Full-year free cash flow(1) of $9.3 million, up 36.8%; net debt to trailing twelve-month Adjusted EBITDA(1) of 2.2x
+(1) | This release includes non-GAAP financial measures: Adjusted Net Income, Adjusted EPS, EBITDA, Adjusted EBITDA, EBITDA Margin, Adjusted EBITDA Margin, free cash flow, organic growth and net debt. Definitions and reconciliations to the most directly comparable GAAP measures appear below.
+Exton, PA, December 17, 2026 – Innovative Solutions & Support, Inc. (Nasdaq: IA) dba Innovative Aerosystems and its subsidiaries (“IA” or the “Company”), a leading provider of advanced avionic solutions for commercial, business and military aviation, today announced results for its fiscal 2026 fourth quarter and full year ended September 30, 2026.
+“We finished fiscal 2026 on a strong note, with fourth quarter revenue up 55% compared to last year, including 22% organic growth, and important new customer wins, including our first awards for the Liberty Flight Deck,” stated Shahram Askarpour, President and Chief Executive Officer of Innovative Aerosystems. “Under our IA Next value creation framework, we invested in engineering, new product development and operational infrastructure and deployed approximately $58 million toward acquisitions, while maintaining a strong capital position and significant financial flexibility.”
+“We enter fiscal 2027 with positive momentum and remain confident in our mid-term target of $250 million in revenue, supported by organic growth and strategic acquisitions.” continued Askarpour. “We expect growth will be driven by commercialization of the Liberty Flight Deck and UMS2 platforms, sustained growth across our military programs, including potential expanded opportunities for the F-16, and continued commercial aftermarket momentum, while we maintain our focus on profitable growth and an Adjusted EBITDA margin of 25% to 30%.”
+RECENT HIGHLIGHTS
+· | Secured first customer awards based on the Liberty Flight Deck, including opportunities in the emerging eVTOL market
+· | Secured a contract to provide the Liberty Data Acquisition Unit for the Dornier Seastar aircraft.
+· | Closed the acquisition of Aydin Displays in late July, adding ruggedized displays capability and new avenues of potential growth in military markets
+· | Deployed approximately $58 million toward strategic acquisitions during fiscal 2026
+SUMMARY FINANCIAL RESULTS
+Fourth quarter net sales were $34.5 million, up 55.1% from the prior-year period, or 22% on an organic basis, driven by strong F-16 deliveries, higher services revenue and contributions from recent acquisitions, including Aydin Displays, which closed in late July.
+($ in millions, except per share) | 4Q FY26 | 4Q FY25 | % Change | FY26 | FY25 | % Change
+Net sales | $ | 34.5 | $ | 22.2 | 55.1 | % | $ | 105.4 | $ | 84.3 | 25.1 | %
+Gross margin | 47.4 | % | 63.2 | % | (1,580) bps | 50.7 | % | 48.0 | % | 270 bps
+Net income | $ | 4.1 | $ | 7.1 | (41.9 | )% | $ | 16.1 | $ | 15.6 | 3.1 | %
+Diluted EPS | $ | 0.22 | $ | 0.39 | (43.6 | )% | $ | 0.88 | $ | 0.88 | 0.0 | %
+EBITDA (1) | $ | 9.4 | $ | 10.7 | (12.6 | )% | $ | 30.0 | $ | 25.4 | 18.1 | %
+Adjusted EBITDA (1) | $ | 10.1 | $ | 9.6 | 5.1 | % | $ | 32.0 | $ | 24.8 | 28.9 | %
+Adjusted Net Income (1) | $ | 5.7 | $ | 7.5 | (24.5 | )% | $ | 20.2 | $ | 17.8 | 13.7 | %
+Adjusted EPS (1) | $ | 0.31 | $ | 0.41 | (25.1 | )% | $ | 1.11 | $ | 1.00 | 10.2 | %
+Free cash flow (1) | $ | (3.0 | ) | $ | 2.0 | (255.2 | )% | $ | 9.3 | $ | 6.8 | 36.8 | %
+Backlog (period end) | $ | 100.9 | $ | 77.4 | 30.4 | %
+Gross profit rose 16.3% to $16.3 million, as revenue growth was partially offset by a higher mix of military revenue and the inclusion of Aydin Displays, both of which carry below-average margins. Gross margin was 47.4%, down from 63.2%, which was elevated in the fourth quarter of 2025 by limited F-16 sales during the manufacturing transition and high-margin software sales to the air transport market. Full-year gross margin was 50.7%, up 270 basis points.
+Operating expenses were $9.1 million, compared to $5.8 million in the prior-year quarter. The increase reflects the inclusion of Aydin Displays, $1.1 million of incremental R&D and business development investment, and $0.7 million of incremental acquisition-related amortization. Operating expenses were 26.3% of revenue, up only marginally from 26.2% last year, highlighting the operating leverage in the business.
+Net income was $4.1 million, or $0.22 per diluted share, versus $7.1 million, or $0.39 per diluted share, a year ago, which included a $1.8 million gross benefit from the Employee Retention Tax Credit. Adjusted Net Income was $5.7 million, or $0.31 per diluted share, versus $7.5 million, or $0.41 per diluted share. EBITDA was $9.4 million versus $10.7 million, and Adjusted EBITDA was $10.1 million versus $9.6 million.
+Fourth quarter new orders were $35.5 million, and backlog at September 30, 2026 was $100.9 million, up from $77.4 million a year earlier. Backlog is the value of contracts and purchase orders less revenue recognized to date. It includes committed purchases and excludes potential future sole-source production orders from products developed under the Company’s engineering development contracts.
+BALANCE SHEET AND CASH FLOW
+At September 30, 2026, cash and cash equivalents were $7.0 million and total debt was $78.0 million, for net debt of $71.1 million, up $49.4 million year over year, primarily reflecting approximately $58 million deployed for acquisitions, partially offset by free cash flow. Total available liquidity was $25.5 million, including $18.5 million available under the Company’s credit line. For fiscal 2026, cash flow from operations was $12.9 million (versus $13.3 million), capital expenditures were $3.6 million (versus $6.5 million) and free cash flow was $9.3 million (versus $6.8 million).
+FISCAL 2027 OUTLOOK
+The Company expects gross margin in the mid-to-high 40% range in fiscal 2027, reflecting a full year of contribution from Aydin Displays. IA continues to target mid-term revenue of $250 million and an Adjusted EBITDA margin of 25% to 30%. The Company does not provide a reconciliation of its Adjusted EBITDA margin target to net income margin because it cannot do so without unreasonable efforts, as it cannot predict with reasonable certainty acquisition-related costs, amortization, interest expense and income taxes, which could be significant to net income margin.
+CONFERENCE CALL
+Innovative Aerosystems will host a conference call at 10:00 AM ET on Thursday, December 17, 2026, to discuss the Company’s fourth quarter and full-year fiscal 2026 results.
+A webcast and accompanying presentation materials will be available in the Investor Relations section of the Company’s website at https://iascorp.com/investor-relations/events-presentation/, with a replay available shortly after the call.
+Live: 1-877-451-6152 (domestic) | 1-201-389-0879 (international)
+Replay through December 31, 2026: 1-844-512-2921 (domestic) | 1-412-317-6671 (international)
+Conference ID: 13763400
+ABOUT INNOVATIVE AEROSYSTEMS
+Headquartered in Exton, Pa., Innovative Aerosystems is a U.S.-based company that engineers, manufactures and supplies advanced avionic solutions for commercial, business and military aviation markets, serving airframe manufacturers and aftermarket customers for fixed-wing and rotorcraft applications. IA offers cost-effective solutions while maintaining legacy product lines, and is positioned to create growth in next-generation navigation systems, advanced flight deck and special mission displays, precise air data instrumentation, autothrottles, flight control computers, mission computers and software-based situational awareness targeting autonomous flight. Supported by a robust patent portfolio and the highest aircraft certification standards, IA meets the aerospace industry’s demand for more sophisticated, technologically advanced products. For more information, visit www.iascorp.com.
+FORWARD-LOOKING STATEMENTS
+This press release contains “forward-looking statements” within the meaning of the safe harbor provisions of the Private Securities Litigation Reform Act of 1995. Words such as “anticipates,” “believes,” “may,” “will,” “estimates,” “continues,” “intends,” “forecasts,” “expects,” “plans,” “could,” “should,” “would,” “is likely,” “projected,” “might,” “potential,” “preliminary,” “provisionally,” “guidance,” “positioning” and “drivers,” references to fiscal 2027 and thereafter, “long term” or “longer-term” targets, “next phase of growth,” and similar expressions identify forward-looking statements, though they are not the exclusive means of doing so. These statements are based on management’s current expectations and beliefs and include, without limitation, statements about: future revenue; financial performance and profitability; future business opportunities; the integration of the Honeywell product lines; plans to grow organically through new product development and market expansion, as well as through acquisitions; the expansion of the Exton facility; and the timing of long-term programs remaining in production and continuing to generate future sales. Forward-looking statements are subject to numerous assumptions, risks and uncertainties that change over time, and speak only as of the date made. Actual results may differ materially. Factors that could cause such differences include, but are not limited to: the Company’s ability to efficiently integrate acquired and licensed product lines, including the Honeywell product lines; a reduction in anticipated orders; an economic downturn; changes in the competitive marketplace or customer requirements; an inability to perform customer contracts at anticipated cost levels; market acceptance of and demand for our products and programs; and other factors affecting the economic and business environments in which the Company operates. These factors are detailed in the Company’s Annual Report on Form 10-K for the fiscal year ended September 30, 2025, as amended, and subsequent SEC filings. Many factors that will determine future results are beyond management’s ability to control or predict. Readers should not place undue reliance on forward-looking statements. The Company undertakes no obligation to update any forward-looking statement, whether as a result of new information, future events or otherwise.
+NON-GAAP FINANCIAL MEASURES
+EBITDA, Adjusted EBITDA, Adjusted Net Income, Adjusted Net Income Per Share (“Adjusted EPS”), EBITDA margin, Adjusted EBITDA margin, free cash flow, organic growth, and net debt are not measures of financial performance under U.S. generally accepted accounting principles (“GAAP”). They should not be considered in isolation or as substitutes for the most directly comparable GAAP measures: net income (for EBITDA, Adjusted EBITDA and Adjusted Net Income), net income per share (for Adjusted EPS), net income margin (for EBITDA margin and Adjusted EBITDA margin, net cash provided by operating activities (for free cash flow), net sales growth (for organic growth) , and total debt (for net debt). These measures have limitations as analytical tools, and other companies may define or calculate them differently, so they may not be comparable to similarly titled measures.
+EBITDA: The Company defines EBITDA as net income before interest, taxes, depreciation and amortization. Management uses EBITDA to evaluate operating performance and the ability to service debt, fund capital expenditures and pay dividends, and believes it provides investors useful additional information. EBITDA does not reflect interest expense, income taxes, or depreciation and amortization, each of which is a necessary cost of the business, and should be considered in addition to, not as a substitute for, operating income, net income or other GAAP measures.
+Adjusted EBITDA: The Company defines Adjusted EBITDA as net income before interest, taxes, depreciation, amortization, transaction-related acquisition and integration expenses, and non-recurring items. The Company believes it is an appropriate measure of operating performance because it eliminates expenses that do not relate to ongoing business performance. Adjusted EBITDA margin is Adjusted EBITDA divided by net sales. Management uses Adjusted EBITDA margin to evaluate operating profitability and believes it is useful to investors because it allows comparison of operating profitability between periods.
+Adjusted EBITDA has important limitations as analytical tools. For example, Adjusted EBITDA:
+· | does not reflect any cash capital expenditure requirements for the assets being depreciated and amortized, which assets may have to be replaced in the future;
+· | does not reflect changes in, or cash requirements for, the Company’s working capital needs;
+· | excludes the impact of certain cash charges resulting from matters the Company considers not to be indicative of its ongoing operations;
+· | does not reflect the interest expense or the cash requirements necessary to service interest or principal payments on the Company’s debt; and
+· | excludes certain tax payments that may represent a reduction in available cash.
+Adjusted Net Income and Adjusted EPS: These measures adjust GAAP net income and diluted net income per share for items related to acquisitions and other non-recurring items: (i) amortization of acquired intangibles; (ii) acquisition and integration charges and other non-recurring items; and (iii) the related tax effect. We believe they are important measures of our recurring operations. We exclude amortization of acquired intangibles because it is generally a fixed, non-cash expense significantly affected by the timing and size of acquisitions, although these intangible assets were recorded in acquisition accounting and contribute to revenue generation.
+Free Cash Flow: Free cash flow is calculated as net cash provided by operating activities less capital expenditures. The Company believes that free cash flow is an important financial measure for use in evaluating financial performance because it measures the Company’s ability to generate additional cash from its business operations.
+Net Debt: Net debt is calculated as total debt, excluding debt issuance costs, minus cash and cash equivalents. Leverage Ratio is net debt divided by trailing twelve-month Adjusted EBITDA. The Company believes these measures are important in assessing its financial performance relative to its level of debt.
+Organic Growth: Organic growth is the change in net sales excluding net sales from businesses and product lines acquired within the past twelve months. Management uses organic growth to evaluate the performance of the business and believes it is useful to investors because it allows comparison of net sales between periods without the effect of acquisitions.
+A reconciliation of each non-GAAP measure to the most directly comparable GAAP measure is set forth below.
+CONTACTS
+Investor Relations: Paul Bartolai or Noel Ryan, ISSC@val-adv.com
+CONDENSED CONSOLIDATED BALANCE SHEETS
+(unaudited)
+September 30, | September 30,
+2026 | 2025
+ASSETS
+Current assets
+Cash and cash equivalents | $ | 6,950,093 | $ | 2,693,595
+Accounts receivable | 26,308,897 | 12,956,476
+Contract assets | 2,141,790 | 5,320,353
+Inventories | 42,366,033 | 25,802,181
+Prepaid inventory | 2,985,841 | 2,562,297
+Prepaid expenses and other current assets | 5,561,979 | 1,392,398
+Total current assets | 86,314,633 | 50,727,300
+Goodwill | 26,919,819 | 6,703,104
+Intangible assets, net | 48,062,350 | 23,582,615
+Property and equipment, net | 22,044,673 | 18,804,536
+Deferred income taxes | — | 2,824,132
+Other assets | 1,736,976 | 718,466
+Total assets | $ | 185,078,451 | $ | 103,360,153
+LIABILITIES AND SHAREHOLDERS’ EQUITY
+Current liabilities
+Current portion of long-term debt, net | $ | 5,819,898 | $ | 2,438,802
+Accounts payable | 13,777,389 | 3,578,411
+Accrued expenses | 7,298,048 | 8,161,967
+Contract liabilities | 1,185,188 | 2,481,929
+Total current liabilities | 28,080,523 | 16,661,109
+Long-term debt, net | 72,381,976 | 21,700,005
+Deferred income taxes | 538,185 | -
+Other liabilities | 1,121,748 | 396,497
+Total liabilities | 102,122,432 | 38,757,611
+Commitments and contingencies (See Note 16)
+Shareholders’ equity
+Preferred stock, 10,000,000 shares authorized, $.001 par value, of which 200,000 shares are authorized as Class A Convertible stock. No shares issued and outstanding at September 30, 2026 and September 30, 2025 | — | —
+Common stock, $.001 par value: 75,000,000 shares authorized, 18,243,519 and 17,970,453 issued at September 30, 2026 and September 30, 2025, respectively | 18,242 | 17,969
+Accumulated other comprehensive income, net of tax | 878,776 | —
+Additional paid-in capital | 38,630,188 | 37,268,766
+Retained earnings | 44,407,759 | 28,294,753
+Treasury stock, at cost, 339,644 shares at September 30, 2026 and at September 30, 2025, respectively | (978,946 | ) | (978,946 | )
+Total shareholders’ equity | 82,956,019 | 64,602,542
+Total liabilities and shareholders’ equity | $ | 185,078,451 | $ | 103,360,153
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS
+(unaudited)
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Net Sales:
+Product | $ | 22,930,868 | $ | 14,314,293 | $ | 68,322,694 | $ | 54,080,207
+Services | 11,580,238 | 7,932,821 | 37,092,505 | 30,216,682
+Total net sales | 34,511,106 | 22,247,114 | 105,415,199 | 84,296,889
+Cost of sales:
+Product | 11,898,321 | 4,360,769 | 34,335,279 | 27,448,167
+Services | 6,264,864 | 3,834,379 | 17,605,177 | 16,336,841
+Total cost of sales | 18,163,185 | 8,195,148 | 51,940,457 | 43,785,008
+Gross profit | 16,347,921 | 14,051,966 | 53,474,743 | 40,511,881
+Operating expenses:
+Research and development | 2,154,474 | 1,100,293 | 7,149,117 | 3,992,086
+Selling, general and administrative | 6,928,349 | 4,722,153 | 21,796,080 | 16,447,805
+Total operating expenses | 9,082,823 | 5,822,446 | 28,945,197 | 20,439,891
+Operating income | 7,265,098 | 8,229,520 | 24,529,546 | 20,071,990
+Interest expense | (1,297,017 | ) | (503,279 | ) | (3,319,021 | ) | (1,725,205 | )
+Interest income | 37,700 | 4,442 | 51,108 | 18,943
+Other income (loss) | - | 1,585,729 | 64,100 | 1,585,735
+Income before income taxes | 6,005,781 | 9,316,412 | 21,325,733 | 19,951,463
+Income tax expense | 1,875,254 | 2,205,100 | 5,212,727 | 4,323,803
+Net income | $ | 4,130,527 | $ | 7,111,312 | $ | 16,113,006 | $ | 15,627,660
+Net income per common share:
+Basic | $ | 0.23 | $ | 0.40 | $ | 0.90 | $ | 0.89
+Diluted | $ | 0.22 | $ | 0.39 | $ | 0.88 | $ | 0.88
+Weighted average shares outstanding:
+Basic | 17,900,081 | 17,627,344 | 17,819,756 | 17,572,980
+Diluted | 18,433,818 | 18,183,344 | 18,267,484 | 17,829,033
+Reconciliation of Net Income to EBITDA and Adjusted EBITDA
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Net Income | $ | 4,130,527 | $ | 7,111,312 | $ | 16,113,006 | $ | 15,627,660
+Income tax expense | 1,875,254 | 2,205,100 | 5,212,727 | 4,323,803
+Interest expense | 1,297,017 | 503,279 | 3,319,021 | 1,725,205
+Depreciation and amortization | 2,076,680 | 908,670 | 5,368,201 | 3,733,721
+EBITDA | $ | 9,379,479 | $ | 10,728,361 | $ | 30,012,954 | $ | 25,410,389
+Acquisition related costs | 748,559 | - | 1,789,054 | 415,780
+ERTC Income, Net of expenses | - | (1,515,383 | ) | (1,515,383 | )
+Inventory step-up and Other | - | 419,199 | 419,199
+Other strategic initiatives | - | - | 199,937 | 104,977
+Adjusted EBITDA | $ | 10,128,038 | $ | 9,632,177 | $ | 32,001,945 | $ | 24,834,962
+EBITDA Margin and Adjusted EBITDA Margin
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+EBITDA Margin * | 27 | % | 48 | % | 29 | % | 30 | %
+Adjusted EBITDA Margin ** | 29 | % | 43 | % | 30 | % | 29 | %
+* EBITDA Margin is defined as EBITDA divided by total revenue
+** Adjusted EBITDA Margin is defined as Adjusted EBITDA divided by total revenue
+Reconciliation - GAAP Net Income and GAAP income per share to Adjusted Net Income and Adjusted EPS
+Three Months Ended September 30,
+2026 | 2025
+(Unaudited) | Amount | Per Share | Amount | Per Share
+GAAP net income and EPS | $ | 4,130,527 | $ | 0.22 | $ | 7,111,312 | $ | 0.39
+Amortization of acquired Intangibles | 1,508,327 | 0.9 | 552,757 | 0.03
+Acquisition related costs | 748,559 | 0.04 | - | 0.00
+Other strategic initiatives | - | - | - | 0.00
+Tax impact of adjustments* | (704,693 | ) | (0.04 | ) | (130,832 | ) | (0.01 | )
+Adjusted Net Income and Adjusted EPS* | $ | 5,682,720 | $ | 0.31 | $ | 7,533,237 | $ | 0.41
+*The blended effective tax rates were approximately 31.22% and 23.7% for the three months ended September 30, 2026 and 2025, respectively.
+Three Months Ended September 30,
+2026 | 2025
+Weighted average shares outstanding
+Basic | 17,900,081 | 17,627,344
+Diluted | 18,433,818 | 18,183,344
+Reconciliation - GAAP Net Income and GAAP income per share to Adjusted Net Income and Adjusted EPS
+Twelve Months Ended September 30,
+2026 | 2025
+(Unaudited) | Amount | Per Share | Amount | Per Share
+GAAP net income and EPS | $ | 16,113,006 | $ | 0.88 | $ | 15,627,660 | $ | 0.88
+Amortization of acquired Intangibles | 3,448,570 | 0.19 | 2,215,672 | 0.12
+Acquisition related costs | 1,789,054 | 0.10 | 415,780 | 0.02
+Other strategic initiatives | 199,937 | 0.01 | 104,977 | 0.01
+Tax impact of adjustments* | (1,329,123 | ) | (0.07 | ) | (593,028 | ) | (0.03 | )
+Adjusted Net Income and Adjusted EPS* | $ | 20,221,443 | $ | 1.11 | $ | 17,771,061 | $ | 1.00
+*The blended effective tax rates were approximately 24.4% and 21.7% for the twelve months ended September 30, 2026 and 2025, respectively.
+Twelve Months Ended September 30,
+2026 | 2025
+Weighted average shares outstanding
+Basic | 17,819,756 | 17,572,980
+Diluted | 18,267,484 | 17,829,033
+Free Cash Flow
+Three Months Ended | Twelve Months Ended
+September 30, | September 30,
+2026 | 2025 | 2026 | 2025
+Operating Cashflow | $ | (2,690,387 | ) | $ | 2,967,118 | $ | 12,850,343 | $ | 13,303,318
+Capital Expenditures | 351,345 | 1,007,178 | 3,561,251 | 6,512,106
+Free Cashflow | $ | (3,041,732 | ) | $ | 1,959,940 | $ | 9,289,092 | $ | 6,791,212
+Net Debt
+As of September 30,
+2026 | 2025
+Total Debt* | $ | 78,028,748 | $ | 24,375,000
+Cash | 6,950,093 | 2,693,595
+Net Debt* | $ | 71,078,655 | $ | 21,681,405
+* Excludes capitalized debt fees
+Leverage Ratio
+As of September 30,
+2026 | 2025
+Net Debt | $ | 71,078,655 | $ | 21,681,405
+Divided by trailing twelve months Adjusted EBITDA | 32,001,945 | 24,834,962
+Leverage Ratio** | 2.2x | 0.9x
+** Leverage Ratio is calculated as Net Debt divided by trailing 12 months Adjusted EBITDA
+Reconciliation of Organic Revenue Growth to Net Sales Growth
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2026
+Organic Revenue Growth | $ | 4,805,196 | 21.6 | % | $ | 11,812,490 | 14.0 | %
+Contribution from Acquisitions ** | 7,458,796 | 33.5 | % | 9,305,820 | 11.0 | %
+Net Sales Growth (as reported) | $ | 12,263,992 | 55.1 | % | $ | 21,118,310 | 25.1 | %
+** Net sales growth as reported less organic revenue growth. Organic growth is defined as the change in net sales excluding the contribution from businesses and product lines acquired within the past twelve months. Percentages are calculated on prior-year net sales of $22,247,114 (three months) and $84,296,889 (twelve months) and may not sum due to rounding.

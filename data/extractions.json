@@ -3266,5 +3266,136 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/ea031640401ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm",
     "saved_at": "2026-12-30T06:09:24+08:00"
+  },
+  {
+    "cik": "1314052",
+    "company": "ANAVEX LIFE SCIENCES CORP.",
+    "accession": "0001731122-26-001574",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": {
+        "value": -19.337,
+        "unit": "USD millions",
+        "quote": "Operating loss | (19,337 | )"
+      },
+      "net_income": {
+        "value": -18.281,
+        "unit": "USD millions",
+        "quote": "Net loss and comprehensive loss | $ | (18,281 | )"
+      },
+      "diluted_eps": {
+        "value": -0.2,
+        "unit": "USD per share",
+        "quote": "Basic and diluted | $ | (0.20 | )"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The release says the fourth quarter net loss was $18.3 million, or $0.20 per share, against $9.8 million, or $0.11 per share, a year earlier.",
+        "quote": "Net loss for the fiscal fourth quarter of 2026 was $18.3 million, or $0.20 per share, compared to a net loss of $9.8 million, or $0.11 per share, for the fiscal fourth quarter of 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The release says fourth quarter research and development expenses rose to $9.0 million from $7.3 million.",
+        "quote": "Research and development expenses were $9.0 million for the fiscal fourth quarter of 2026 compared to $7.3 million for the fiscal fourth quarter of 2025."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The release says fourth quarter general and administrative expenses rose to $10.3 million from $3.6 million.",
+        "quote": "General and administrative expenses were $10.3 million for the fiscal fourth quarter of 2026 compared to $3.6 million for the fiscal fourth quarter of 2025."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects its cash at the end of the quarter to fund operations and currently planned development through fiscal year 2028.",
+        "quote": "The Company’s cash balance at the end of the fiscal fourth quarter of 2026 is expected to fund operations and currently planned development activities through fiscal year 2028."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls recent study and FDA filing work important steps, while the release says start-up of two planned trials is paused over paediatric dosing."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1314052-0001731122-26-001574.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/0001731122-26-001574-index.htm",
+    "saved_at": "2026-12-31T06:09:24+08:00"
+  },
+  {
+    "cik": "1378590",
+    "company": "Bridgeline Digital, Inc.",
+    "accession": "0001437749-26-040825",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 3.77,
+        "unit": "USD millions",
+        "quote": "Total net revenue | 3,770"
+      },
+      "operating_income": {
+        "value": -0.63,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (630 | )"
+      },
+      "net_income": {
+        "value": -0.573,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (573 | )"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.05 | )"
+      }
+    },
+    "guidance": {
+      "text": "Bridgeline expects to generate cash in fiscal 2027.",
+      "quote": "Bridgeline expects to generate cash in fiscal 2027."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says fourth quarter total revenue was $3.8 million, against $3.9 million a year earlier.",
+        "quote": "Total Revenue: $3.8 million, compared with $3.9 million in the prior year quarter."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says new-customer ARR sales grew 78% to $1.2 million in the year while operating expenses were cut by 8%.",
+        "quote": "grew new-customer ARR sales by 78% to $1.2 million, all while cutting operating expenses by 8% to position us for a cash positive FY27."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The release says fourth quarter gross margin was 62%, against 66% a year earlier.",
+        "quote": "Gross margin was 62% for the quarter ended September 30, 2026, as compared to 66% for the same period last year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company enters fiscal 2027 with a pipeline 20% larger than a year ago.",
+        "quote": "We enter fiscal 2027 with a pipeline 20% larger than a year ago"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of a record year for new-customer wins, a larger pipeline and a cash positive fiscal 2027."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1378590-0001437749-26-040825.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/ex_1062162.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/0001437749-26-040825-index.htm",
+    "saved_at": "2026-12-31T06:09:24+08:00"
   }
 ]

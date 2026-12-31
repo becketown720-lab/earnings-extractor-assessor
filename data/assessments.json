@@ -33889,5 +33889,640 @@
     "filing_found": false,
     "recheck": false,
     "assessed_at": "2026-12-31T06:37:37+08:00"
+  },
+  {
+    "accession": "0001193125-26-487939",
+    "cik": "710752",
+    "company": "SABINE ROYALTY TRUST",
+    "period_end": "2026-11-30",
+    "period_label": "monthly distribution for December 2026 (no quarterly results)",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty, rightly: this is a monthly distribution notice and gives no quarterly revenue. The SEC figures could not be read today."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty, rightly: the monthly distribution notice gives no operating income."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty, rightly: the monthly distribution notice gives no net income."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty, rightly: the notice gives a distribution of $0.423940 per unit, not diluted EPS."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "No figure to check: the notice gives no revenue, income or EPS, and the watcher rightly wrote null. Both claim quotes are in the release word for word."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "The release gives none of the four figures and no guidance, so nothing is missing."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "It says plainly there are no quarterly results and quotes the Trustee's two statements, but it does not record the $0.423940 per unit distribution, which the analyst would want."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "net_income": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "diluted_eps": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own table: gas volume 1,163,835 against 1,030,611 Mcf; oil price $84.82 against $82.57; gas price $3.22 against $2.59; oil volume 46,815 against 49,139 barrels. The fundamentals cannot test it."
+      },
+      "M2": {
+        "verdict": "cannot check",
+        "reason": "The release states $548,000 against $457,000 a year ago, but neither the fundamentals nor any table in the release can test it independently."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The release shows gas volume and both prices up but oil volume down (46,815 against 49,139 barrels), and Ad Valorem taxes up to $548,000 from $457,000, so a balanced tone fits."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The Trustee says this month's distribution is higher than last month's, mainly due to more gas production and higher prices, slightly offset by lower oil volumes.",
+        "quote": "This month’s distribution is higher than the previous month’s primarily due to an increase in natural gas production along with higher oil and natural gas pricing, slightly offset by lower oil volumes.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "About $548,000 of 2026 Ad Valorem taxes were deducted this month, against $457,000 a year earlier.",
+        "quote": "Approximately $548,000 for 2026 Ad Valorem taxes were deducted from this month’s distribution as compared to $457,000 this time last year.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The Trustee reports a higher distribution in factual terms and notes lower oil volumes and higher Ad Valorem taxes."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-01T06:37:48+08:00"
+  },
+  {
+    "accession": "0001731122-26-001574",
+    "cik": "1314052",
+    "company": "ANAVEX LIFE SCIENCES CORP.",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The watcher left it empty, rightly: the release's statement of operations has no revenue line, only operating expenses and other income."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release's three-month table and holds the number (19,337 thousand loss). The SEC figures could not be read today."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release's three-month table and holds the number (18,281 thousand loss). The SEC figures could not be read today."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release and holds -0.20. The table agrees: 18,281 over 92,712 thousand shares is 0.20. The SEC figures could not be read today."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All three quotes are in the release and hold their numbers, taken from the three-month table and not the full-year one. The check against the filed annual report is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "Operating loss, net loss and EPS are all there. The release gives no revenue, so null is right. The cash runway statement is kept as claim M4."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "Usable, with clear quarter figures and the paused trials noted. It does not say that the fourth quarter holds $19.3 million of the full-year operating loss of $25.9 million, which an analyst would want to know."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": null,
+        "quote_found": null,
+        "number_in_quote": null,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "nothing to check: the watcher left this figure empty (null)"
+      },
+      "operating_income": {
+        "extracted": "-19.337 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "-18.281 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "-0.20 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own table: net loss of 18,281 against 9,827 thousand, and $0.20 against $0.11 per share. The net loss grew 86.0%."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own table: research and development of 9,016 against 7,294 thousand, up 23.6%."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own table: general and administrative of 10,321 against 3,550 thousand, up 190.7%. The release puts this mainly down to legal fees and the contested annual meeting."
+      },
+      "M4": {
+        "verdict": "does not match",
+        "reason": "Not consistent with the latest quarter: at its $18.3 million net loss, cash of $108.6 million covers about 6 quarters, and fiscal 2028 ends in 8. At the full-year loss of $21.5 million it would last. The release gives no cash flow table."
+      }
+    },
+    "tone": {
+      "verdict": "supported",
+      "reason": "The quarter's net loss grew to 18.281 from 9.827 USD millions, but the full-year loss fell to 21.476 from 46.377 and cash rose to 108.648 from 102.577. Good and bad news together fit a balanced tone."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": -19.337,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": -18.281,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": -0.2,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": null,
+        "this_quarter_from": null,
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The release says the fourth quarter net loss was $18.3 million, or $0.20 per share, against $9.8 million, or $0.11 per share, a year earlier.",
+        "quote": "Net loss for the fiscal fourth quarter of 2026 was $18.3 million, or $0.20 per share, compared to a net loss of $9.8 million, or $0.11 per share, for the fiscal fourth quarter of 2025.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The release says fourth quarter research and development expenses rose to $9.0 million from $7.3 million.",
+        "quote": "Research and development expenses were $9.0 million for the fiscal fourth quarter of 2026 compared to $7.3 million for the fiscal fourth quarter of 2025.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The release says fourth quarter general and administrative expenses rose to $10.3 million from $3.6 million.",
+        "quote": "General and administrative expenses were $10.3 million for the fiscal fourth quarter of 2026 compared to $3.6 million for the fiscal fourth quarter of 2025.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects its cash at the end of the quarter to fund operations and currently planned development through fiscal year 2028.",
+        "quote": "The Company’s cash balance at the end of the fiscal fourth quarter of 2026 is expected to fund operations and currently planned development activities through fiscal year 2028.",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "balanced",
+      "reason": "The CEO calls recent study and FDA filing work important steps, while the release says start-up of two planned trials is paused over paediatric dosing."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-01T06:37:48+08:00"
+  },
+  {
+    "accession": "0001437749-26-040825",
+    "cik": "1378590",
+    "company": "Bridgeline Digital, Inc.",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "verdicts": {
+      "revenue": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release's three-month table and holds the number (3,770 thousand). The SEC figures could not be read today."
+      },
+      "operating_income": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release's three-month table and holds the number (630 thousand loss). The SEC figures could not be read today."
+      },
+      "net_income": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release's three-month table and holds the number (573 thousand loss). The SEC figures could not be read today."
+      },
+      "diluted_eps": {
+        "verdict": "cannot check",
+        "reason": "The quote is in the release and holds -0.05. The table agrees: 573 over 12,107 thousand shares is 0.05. The SEC figures could not be read today."
+      }
+    },
+    "ratings": {
+      "S1": {
+        "score": 5,
+        "reason": "All four quotes are in the release and hold their numbers, taken from the three-month columns. The check against the filed annual report is still to come."
+      },
+      "S2": {
+        "score": 5,
+        "reason": "All four figures are there, and the only guidance, that Bridgeline expects to generate cash in fiscal 2027, is quoted."
+      },
+      "S3": {
+        "score": 4,
+        "reason": "Usable as it stands, with the lower gross margin quoted. It does not say that the operating loss widened to 630 from 482 thousand, or that the quarter holds 232 thousand of restructuring and acquisition costs."
+      }
+    },
+    "checks": {
+      "revenue": {
+        "extracted": "3.77 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "operating_income": {
+        "extracted": "-0.63 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "net_income": {
+        "extracted": "-0.573 USD millions",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      },
+      "diluted_eps": {
+        "extracted": "-0.05 USD per share",
+        "quote_found": true,
+        "number_in_quote": true,
+        "filed": null,
+        "filed_value": null,
+        "filed_tag": null,
+        "filed_form": null,
+        "filed_on": null,
+        "filed_period": null,
+        "difference": null,
+        "match": null,
+        "note": "The filed figures could not be read today (blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run)."
+      }
+    },
+    "claims": {
+      "M1": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own table: total net revenue of 3,770 against 3,871 thousand, down 2.6%."
+      },
+      "M2": {
+        "verdict": "matches",
+        "reason": "The cost part is borne out by the release's table: full-year operating expenses of 11,668 against 12,668 thousand, down 7.9%. In the fourth quarter alone they fell 2.0%. The 78% ARR growth has no table to test it."
+      },
+      "M3": {
+        "verdict": "matches",
+        "reason": "Tested on the release's own table: gross profit of 2,334 on revenue of 3,770 thousand is 61.9%, against 2,542 on 3,871, or 65.7%, a year earlier."
+      },
+      "M4": {
+        "verdict": "cannot check",
+        "reason": "The release gives no pipeline figures, so the 20% cannot be tested. The latest trend is mixed: total revenue fell 2.6% on a year ago in the quarter, while the release says core revenue rose 8%."
+      }
+    },
+    "tone": {
+      "verdict": "not supported",
+      "reason": "In the quarter, revenue fell 2.6%, gross margin fell to 62% from 66%, and the net loss widened to 573 from 365 thousand. The full-year net loss did narrow, to 1,559 from 2,518 thousand, so the numbers are mixed, not plainly positive."
+    },
+    "fundamentals": [
+      {
+        "key": "revenue",
+        "name": "Revenue (USD millions)",
+        "this_quarter": 3.77,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_income",
+        "name": "Operating income (USD millions)",
+        "this_quarter": -0.63,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_income",
+        "name": "Net income (USD millions)",
+        "this_quarter": -0.573,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "diluted_eps",
+        "name": "Diluted EPS (USD)",
+        "this_quarter": -0.05,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "operating_margin",
+        "name": "Operating margin",
+        "this_quarter": -16.710875331564985,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      },
+      {
+        "key": "net_margin",
+        "name": "Net margin",
+        "this_quarter": -15.198938992042438,
+        "this_quarter_from": "release",
+        "year_ago": null,
+        "change_year": null,
+        "previous_quarter": null,
+        "change_quarter": null
+      }
+    ],
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The release says fourth quarter total revenue was $3.8 million, against $3.9 million a year earlier.",
+        "quote": "Total Revenue: $3.8 million, compared with $3.9 million in the prior year quarter.",
+        "quote_found": true
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says new-customer ARR sales grew 78% to $1.2 million in the year while operating expenses were cut by 8%.",
+        "quote": "grew new-customer ARR sales by 78% to $1.2 million, all while cutting operating expenses by 8% to position us for a cash positive FY27.",
+        "quote_found": true
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The release says fourth quarter gross margin was 62%, against 66% a year earlier.",
+        "quote": "Gross margin was 62% for the quarter ended September 30, 2026, as compared to 66% for the same period last year.",
+        "quote_found": true
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company enters fiscal 2027 with a pipeline 20% larger than a year ago.",
+        "quote": "We enter fiscal 2027 with a pipeline 20% larger than a year ago",
+        "quote_found": true
+      }
+    ],
+    "watcher_tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of a record year for new-customer wins, a larger pipeline and a cash positive fiscal 2027."
+    },
+    "picked_from_radar": true,
+    "filing_found": false,
+    "recheck": true,
+    "assessed_at": "2027-01-01T06:37:48+08:00"
   }
 ]

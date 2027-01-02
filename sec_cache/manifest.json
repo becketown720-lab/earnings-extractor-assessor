@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2027-01-01T10:07:22+08:00",
+  "fetched_at": "2027-01-02T09:55:52+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-29",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "first_run": false,
     "note": null
   },
@@ -14,45 +14,45 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-29&enddt=2026-12-31",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-29&enddt=2027-01-01",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 688 ms"
+      "detail": "HTTP 200, 7 KB in 230 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 100 ms"
+      "detail": "HTTP 200, 148 KB in 78 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 84 ms"
+      "detail": "HTTP 200, 156 KB in 60 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 58 ms"
+      "detail": "HTTP 200, 153 KB in 52 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 141 ms"
+      "detail": "HTTP 200, 3,175 KB in 126 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 140 ms"
+      "detail": "HTTP 200, 4,447 KB in 72 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 97 ms"
+      "detail": "HTTP 200, 2,745 KB in 79 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -64,13 +64,13 @@
       "name": "ANAVEX LIFE SCIENCES CORP. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001314052.json",
       "ok": true,
-      "detail": "HTTP 200, 1,422 KB in 296 ms"
+      "detail": "HTTP 200, 1,422 KB in 282 ms"
     },
     {
       "name": "Bridgeline Digital, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001378590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,559 KB in 216 ms"
+      "detail": "HTTP 200, 2,559 KB in 334 ms"
     }
   ],
   "files": [
